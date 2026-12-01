@@ -257,9 +257,20 @@ def send_daily_summary(cfg: Dict[str, Any], tickers: List[Dict[str, Any]], out_d
     pct = float(opts.get("drop_threshold_pct", 10))
     rising = [r["ticker"] for r in load_json(os.path.join(out_dir, "trending.json"), {}).get("rows", [])
               if r.get("status") == "rising"]
-    texts = market.compose_summary(market.new_york_today(), drops.get("market_date"), drops["drops"], pct,
+    day = market.new_york_today()
+    n_days = int(opts.get("earnings_warning_days", 2))
+    soon = []
+    if opts.get("earnings_warning", True):
+        # Your watchlist plus every alert/watch-tier stock; dates come from the earnings cache the scan just filled.
+        from scanner.cache import cache
+        followed = [t["ticker"] for t in tickers if t.get("on_watchlist") or t.get("tier")]
+        ec = cache("earnings")
+        dates = {t: [r["date"] for r in (ec.get(t, None) or [])] for t in followed}
+        soon = market.upcoming_earnings(dates, followed, day, n_days)
+    texts = market.compose_summary(day, drops.get("market_date"), drops["drops"], pct,
                                    tickers, threshold, rising, dashboard_url(),
-                                   watch_threshold=cfg.get("watch_threshold"))
+                                   watch_threshold=cfg.get("watch_threshold"),
+                                   earnings_soon=soon, earnings_days=n_days)
     if drops["status"] != "ok":
         texts[0] = texts[0].replace("No S&P500 stock fell", "Couldn't check S&P500 drops; none known")
     print("[summary]\n" + "\n---\n".join(texts))

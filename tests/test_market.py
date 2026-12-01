@@ -1,7 +1,8 @@
 """Offline tests for the S&P 500 big-drop finder and the daily summary text."""
 import unittest
 
-from scanner.market import SMS_LIMIT, compose_summary, find_drops, find_moves, pack_texts, top_movers
+from scanner.market import (SMS_LIMIT, compose_summary, find_drops, find_moves, next_trading_days, pack_texts,
+                            top_movers, upcoming_earnings)
 
 
 def series(*closes, last="2026-10-12"):
@@ -45,6 +46,25 @@ class Movers(unittest.TestCase):
         all_m = top_movers(moves, 10)
         self.assertEqual([x["ticker"] for x in all_m["gainers"]], ["UP1", "UP2"])  # flat is neither
         self.assertEqual([x["ticker"] for x in all_m["losers"]], ["DN2", "DN1"])
+
+
+class EarningsWarning(unittest.TestCase):
+    def test_next_trading_days_skip_weekends(self):
+        self.assertEqual(next_trading_days("2026-11-27", 2), ["2026-11-30", "2026-12-01"])  # Fri -> Mon, Tue
+
+    def test_only_reports_in_window_soonest_first(self):
+        dates = {"AAA": ["2026-08-01", "2026-12-01"],   # Tue - in window
+                 "BBB": ["2026-11-30"],                 # Mon - in window
+                 "CCC": ["2026-12-02"],                 # Wed - outside 2 trading days
+                 "DDD": ["2026-11-27"]}                 # today - already happened / tonight, not counted
+        got = upcoming_earnings(dates, ["AAA", "BBB", "CCC", "DDD", "AAA"], "2026-11-27", 2)
+        self.assertEqual(got, [("BBB", "2026-11-30"), ("AAA", "2026-12-01")])
+
+    def test_summary_line(self):
+        t = "\n".join(compose_summary("2026-11-27", "2026-11-27", [], 10, [], 5.0, [],
+                                      earnings_soon=[("BBB", "2026-11-30"), ("AAA", "2026-12-01")]))
+        self.assertIn("Earnings next 2 trading days: BBB Mon, AAA Tue", t)
+        self.assertNotIn("Earnings", "\n".join(compose_summary("2026-11-27", "2026-11-27", [], 10, [], 5.0, [])))
 
 
 class Packing(unittest.TestCase):

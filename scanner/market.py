@@ -85,9 +85,33 @@ def pack_texts(lines: List[str], limit: int = SMS_LIMIT, max_texts: int = 3) -> 
     return texts
 
 
+def next_trading_days(day: str, n: int) -> List[str]:
+    """Pure. The next n weekdays after `day` (market holidays are not skipped)."""
+    d = date.fromisoformat(day)
+    out: List[str] = []
+    while len(out) < n:
+        d += timedelta(days=1)
+        if d.weekday() < 5:
+            out.append(d.isoformat())
+    return out
+
+
+def upcoming_earnings(report_dates: Dict[str, List[str]], tickers: List[str], day: str,
+                      n_days: int) -> List[Tuple[str, str]]:
+    """Pure. [(ticker, YYYY-MM-DD)] for tickers reporting in the next n trading days, soonest first."""
+    window = set(next_trading_days(day, n_days))
+    hits = []
+    for t in dict.fromkeys(tickers):  # keep order, drop duplicates
+        soon = sorted(d for d in report_dates.get(t, []) if d in window)
+        if soon:
+            hits.append((t, soon[0]))
+    return sorted(hits, key=lambda x: (x[1], x[0]))
+
+
 def compose_summary(day: str, market_date: Optional[str], drops: List[Dict[str, Any]], threshold_pct: float,
                     tickers: List[Dict[str, Any]], alert_threshold: float, rising: List[str],
-                    dashboard_url: str = "", watch_threshold: Optional[float] = None) -> List[str]:
+                    dashboard_url: str = "", watch_threshold: Optional[float] = None,
+                    earnings_soon: Optional[List[Tuple[str, str]]] = None, earnings_days: int = 2) -> List[str]:
     """Pure. Builds the daily summary as a list of SMS-sized texts."""
     d = datetime.strptime(day, "%Y-%m-%d")
     lines = [f"Daily scan {d.month}/{d.day}"]
@@ -99,6 +123,11 @@ def compose_summary(day: str, market_date: Optional[str], drops: List[Dict[str, 
         lines.append(f"S&P500 down {threshold_pct:g}%+: {shown}{more}")
     else:
         lines.append(f"No S&P500 stock fell {threshold_pct:g}%+ today.")
+    if earnings_soon:
+        wd = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+        shown = ", ".join(f"{t} {wd[date.fromisoformat(d).weekday()]}" for t, d in earnings_soon[:8])
+        more = f" +{len(earnings_soon) - 8} more" if len(earnings_soon) > 8 else ""
+        lines.append(f"\u26a0\ufe0f Earnings next {earnings_days} trading days: {shown}{more}")
     alerts = [t for t in tickers if t["score"] >= alert_threshold]
     if alerts:
         lines.append("ALERTS: " + ", ".join(f"{t['ticker']} {t['score']:.1f}" for t in alerts))
