@@ -1,19 +1,24 @@
-"""Text-message alerts via a carrier email-to-SMS gateway (free), plus an
-optional ntfy.sh push notification as a backup.
+"""Alert delivery. Every channel is optional and configured by environment
+variables (GitHub Actions secrets); a missing or failing channel is logged and
+skipped - it never crashes the scan.
 
-Every setting comes from environment variables (GitHub Actions secrets). If
-any are missing we log and carry on - a missing secret never crashes the scan.
-
-Reliability warning: carriers treat email-to-SMS as a legacy feature. AT&T shut
-its gateway down in 2025, and Verizon/T-Mobile may delay or silently drop
-messages. That's why the optional NTFY_TOPIC backup exists.
+Channels:
+  - Email (default): sent from SMTP_EMAIL (a Gmail + app password) to
+    ALERT_EMAIL, or back to SMTP_EMAIL itself. Turn on Gmail app notifications
+    to get a phone alert.
+  - Telegram (recommended for instant phone pushes): TELEGRAM_BOT_TOKEN +
+    TELEGRAM_CHAT_ID. Free and reliable on iPhone and Android.
+  - Carrier email-to-SMS: ALERT_PHONE + ALERT_CARRIER_GATEWAY. Legacy - AT&T
+    (2025) and Verizon (vtext/vzwpix, Nov 2026) have shut their gateways down,
+    so this only still works on some smaller carriers.
+  - ntfy.sh push: NTFY_TOPIC.
 """
 from __future__ import annotations
 
 import os
 import smtplib
 from email.message import EmailMessage
-from typing import Any, Dict, List
+from typing import Any, Dict, List, Optional
 
 SMS_LIMIT = 160  # one SMS segment; gateways truncate or split anything longer
 
@@ -39,42 +44,66 @@ def _short(name: str) -> str:
             "congressional_trades": "congress", "social_spike": "social", "chart_patterns": "chart"}.get(name, name)
 
 
-def send_sms(text: str) -> bool:
+def _smtp_send(to: str, subject: str, body: str) -> bool:
     sender = os.environ.get("SMTP_EMAIL", "").strip()
     password = os.environ.get("SMTP_APP_PASSWORD", "").replace(" ", "").strip()
-    phone = "".join(ch for ch in os.environ.get("ALERT_PHONE", "") if ch.isdigit())
-    gateway = os.environ.get("ALERT_CARRIER_GATEWAY", "").strip().lstrip("@")
-    missing = [n for n, v in (("SMTP_EMAIL", sender), ("SMTP_APP_PASSWORD", password),
-                              ("ALERT_PHONE", phone), ("ALERT_CARRIER_GATEWAY", gateway)) if not v]
-    if missing:
-        print(f"[alerts] SMS skipped - missing secrets: {', '.join(missing)}")
+    if not sender or not password:
         return False
     msg = EmailMessage()
     msg["From"] = sender
-    msg["To"] = f"{phone}@{gateway}"
-    msg["Subject"] = ""  # subjects show up as clutter on most phones
-    msg.set_content(text)
+    msg["To"] = to
+    msg["Subject"] = subject
+    msg.set_content(body)
+    with smtplib.SMTP_SSL(os.environ.get("SMTP_HOST", "smtp.gmail.com"), 465, timeout=30) as s:
+        s.login(sender, password)
+        s.send_message(msg)
+    return True
+
+
+def send_email(subject: str, body: str) -> bool:
+    to = (os.environ.get("ALERT_EMAIL") or os.environ.get("SMTP_EMAIL") or "").strip()
+    if not to or not os.environ.get("SMTP_APP_PASSWORD"):
+        print("[alerts] email skipped - SMTP_EMAIL / SMTP_APP_PASSWORD not set")
+        return False
     try:
-        with smtplib.SMTP_SSL(os.environ.get("SMTP_HOST", "smtp.gmail.com"), 465, timeout=30) as s:
-            s.login(sender, password)
-            s.send_message(msg)
-        print(f"[alerts] SMS sent to ***{phone[-4:]}@{gateway}")
-        return True
+        ok = _smtp_send(to, subject, body)
+        print("[alerts] email sent" if ok else "[alerts] email skipped")
+        return ok
     except Exception as e:  # noqa: BLE001 - log, never crash the scan
+        print(f"[alerts] email failed: {type(e).__name__}: {e}")
+        return False
+
+
+def send_sms(text: str) -> bool:
+    phone = "".join(ch for ch in os.environ.get("ALERT_PHONE", "") if ch.isdigit())
+    gateway = os.environ.get("ALERT_CARRIER_GATEWAY", "").strip().lstrip("@")
+    if not phone or not gateway:
+        return False  # not configured (the normal case now that big carriers closed their gateways)
+    try:
+        ok = _smtp_send(f"{phone}@{gateway}", "", text)  # subjects show up as clutter on phones
+        print(f"[alerts] SMS sent to ***{phone[-4:]}@{gateway}" if ok else "[alerts] SMS skipped - no SMTP login")
+        return ok
+    except Exception as e:  # noqa: BLE001
         print(f"[alerts] SMS failed: {type(e).__name__}: {e}")
         return False
 
 
-def send_texts(parts: List[str]) -> bool:
-    """Several SMS-sized messages in order (a long summary split into parts)."""
-    import time
+def send_telegram(text: str) -> bool:
+    token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+    chat = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+    if not token or not chat:
+        return False
+    try:
+        import requests
 
-    ok = True
-    for i, part in enumerate(parts):
-        ok = send_sms(part) and ok
-        if i < len(parts) - 1:
-            time.sleep(3)  # helps the carrier deliver them in order
-    return ok
+        r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage", timeout=20,
+                          json={"chat_id": chat, "text": text, "disable_web_page_preview": True})
+        r.raise_for_status()
+        print("[alerts] telegram sent")
+        return True
+    except Exception as e:  # noqa: BLE001 - never print the token
+        print(f"[alerts] telegram failed: {type(e).__name__}")
+        return False
 
 
 def send_ntfy(text: str) -> bool:
@@ -93,14 +122,29 @@ def send_ntfy(text: str) -> bool:
         return False
 
 
+def deliver(subject: str, text: str, sms_parts: Optional[List[str]] = None) -> bool:
+    """Send one message through every configured channel. True if any succeeded."""
+    import time
+
+    results = [send_telegram(text), send_email(subject, text)]
+    for i, part in enumerate(sms_parts or [text]):
+        results.append(send_sms(part))
+        if sms_parts and i < len(sms_parts) - 1:
+            time.sleep(3)  # helps the carrier deliver multi-part texts in order
+    results.append(send_ntfy(text))
+    if not any(results):
+        print("[alerts] WARNING: no alert channel delivered this message")
+    return any(results)
+
+
 def notify(alerts: List[Dict[str, Any]], dashboard_url: str = "") -> bool:
     text = build_sms(alerts, dashboard_url)
     if not text:
         return False
     print(f"[alerts] message: {text}")
-    sms_ok = send_sms(text)
-    push_ok = send_ntfy(text)
-    return sms_ok or push_ok
+    top = max(alerts, key=lambda a: a["score"])
+    subject = f"Stock alert: {top['ticker']} {top['score']:.1f}" + (f" +{len(alerts) - 1} more" if len(alerts) > 1 else "")
+    return deliver(subject, text)
 
 
 def should_alert(ticker: str, score: float, today_iso: str, state: Dict[str, Any],
@@ -128,7 +172,7 @@ if __name__ == "__main__":
                             {"name": "social_spike", "triggered": False}]}
         msg = "PRACTICE (not real) " + build_sms([fake], "https://danielzivkeeper.github.io/stock-trend-scanner/")
     else:
-        msg = "Test text from your stock scanner - alerts are working. Real ones look like: HIMS 6.1 (EPS+insiders)"
-    ok_sms, ok_push = send_sms(msg), send_ntfy(msg)
-    print(f"[alerts] test result: sms={'sent' if ok_sms else 'NOT sent'}, ntfy={'sent' if ok_push else 'not configured/failed'}")
-    sys.exit(0 if (ok_sms or ok_push) else 1)
+        msg = "Test from your stock scanner - alerts are working. Real ones look like: HIMS 6.1 (EPS+insiders)"
+    ok = deliver("Stock scanner test" if "--sample" not in sys.argv else "PRACTICE stock alert", msg)
+    print(f"[alerts] test result: {'delivered' if ok else 'NOT delivered on any channel'}")
+    sys.exit(0 if ok else 1)

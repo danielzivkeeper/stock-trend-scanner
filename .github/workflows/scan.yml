@@ -1,14 +1,14 @@
 # Runs the scanner on GitHub's servers (free) - your computer can be off.
-# Schedule is in UTC. 12:30 UTC = 8:30am New York (before the open) and
-# 21:30 UTC = 5:30pm New York (after the close) during daylight time; an hour
-# earlier in local time during winter. GitHub may start scheduled runs 5-30
-# minutes late at busy times - that's normal.
+# Schedule is in UTC: 12:07 and 21:43 UTC = 8:07am / 5:43pm New York in summer,
+# 7:07am / 4:43pm in winter (before the open / after the close prices settle).
+# Odd minutes on purpose: GitHub delays runs scheduled at busy times like :00
+# and :30, sometimes by hours.
 name: Scan watchlist
 
 on:
   schedule:
-    - cron: "30 12 * * 1-5"
-    - cron: "30 21 * * 1-5"
+    - cron: "7 12 * * 1-5"
+    - cron: "43 21 * * 1-5"
   workflow_dispatch:      # adds a "Run workflow" button on the Actions tab
     inputs:
       daily_summary:
@@ -56,11 +56,14 @@ jobs:
           ALERT_PHONE: ${{ secrets.ALERT_PHONE }}
           ALERT_CARRIER_GATEWAY: ${{ secrets.ALERT_CARRIER_GATEWAY }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          ALERT_EMAIL: ${{ secrets.ALERT_EMAIL }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           SEC_CONTACT_EMAIL: ${{ secrets.SEC_CONTACT_EMAIL }}
           REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
           REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
-        # The 21:30 UTC (after-close) run also sends the daily summary text.
-        run: python -m scanner.run_scan ${{ (github.event.schedule == '30 21 * * 1-5' || inputs.daily_summary) && '--daily-summary' || '' }}
+        # The 21:43 UTC (after-close) run also sends the daily summary.
+        run: python -m scanner.run_scan ${{ (github.event.schedule == '43 21 * * 1-5' || inputs.daily_summary) && '--daily-summary' || '' }}
 
       - name: Update track record (forward test of past alerts)
         continue-on-error: true

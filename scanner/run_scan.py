@@ -264,8 +264,7 @@ def send_daily_summary(cfg: Dict[str, Any], tickers: List[Dict[str, Any]], out_d
         texts[0] = texts[0].replace("No S&P500 stock fell", "Couldn't check S&P500 drops; none known")
     print("[summary]\n" + "\n---\n".join(texts))
     if opts.get("enabled", True) and not no_send:
-        alerts.send_texts(texts)
-        alerts.send_ntfy("\n".join(texts))
+        alerts.deliver(texts[0].split("\n")[0], "\n".join(texts), sms_parts=texts)
 
 
 if __name__ == "__main__":
