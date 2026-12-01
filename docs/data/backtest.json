@@ -153,10 +153,14 @@
     "short_squeeze_setup",
     "chart_patterns"
    ],
-   "status": "pending",
+   "status": "done",
    "entry_date": "2026-11-13",
    "entry": 61.11000061035156,
-   "note": "9 of 10 trading days elapsed"
+   "exit_date": "2026-11-30",
+   "exit": 59.58000183105469,
+   "return": -0.025,
+   "spy_return": -0.0284,
+   "excess": 0.0034
   },
   {
    "ticker": "NBIS",
@@ -170,7 +174,7 @@
    "status": "pending",
    "entry_date": "2026-11-16",
    "entry": 107.12999725341797,
-   "note": "8 of 10 trading days elapsed"
+   "note": "9 of 10 trading days elapsed"
   },
   {
    "ticker": "SG",
@@ -184,7 +188,7 @@
    "status": "pending",
    "entry_date": "2026-11-16",
    "entry": 12.109999656677246,
-   "note": "8 of 10 trading days elapsed"
+   "note": "9 of 10 trading days elapsed"
   },
   {
    "ticker": "PRU",
@@ -198,7 +202,7 @@
    "status": "pending",
    "entry_date": "2026-11-17",
    "entry": 120.90624237060547,
-   "note": "7 of 10 trading days elapsed"
+   "note": "8 of 10 trading days elapsed"
   },
   {
    "ticker": "HSY",
@@ -212,7 +216,7 @@
    "status": "pending",
    "entry_date": "2026-11-27",
    "entry": 182.77000427246094,
-   "note": "0 of 10 trading days elapsed"
+   "note": "1 of 10 trading days elapsed"
   },
   {
    "ticker": "LYV",
@@ -224,19 +228,21 @@
     "social_spike"
    ],
    "status": "pending",
-   "note": "entry day not reached yet"
+   "entry_date": "2026-11-30",
+   "entry": 183.7899932861328,
+   "note": "0 of 10 trading days elapsed"
   }
  ],
  "summary": {
   "hold_days": 10,
   "min_score": 5.0,
-  "completed": 8,
-  "pending": 6,
-  "avg_return": -0.0117,
-  "median_return": -0.0008,
-  "win_rate": 0.5,
-  "avg_excess_vs_spy": 0.0294,
-  "beat_spy_rate": 0.75
+  "completed": 9,
+  "pending": 5,
+  "avg_return": -0.0131,
+  "median_return": -0.0172,
+  "win_rate": 0.4444,
+  "avg_excess_vs_spy": 0.0265,
+  "beat_spy_rate": 0.7778
  },
- "generated_at": "2026-11-28T03:34:30+00:00"
+ "generated_at": "2026-12-01T03:17:25+00:00"
 }
