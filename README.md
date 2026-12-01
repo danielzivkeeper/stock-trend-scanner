@@ -53,7 +53,7 @@ Verizon (November 2026) and AT&T (2025) shut down their free email-to-text gatew
 - **Email** (on by default): sent from your Gmail to itself, or to an `ALERT_EMAIL` secret if you add one. Turn on notifications in the Gmail app to get them on your phone.
 - **Telegram** (optional, recommended): instant phone notifications. Add `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID` secrets.
 
-To check that alerts reach you, go to **Actions → Send test alert → Run workflow**.
+You can switch each channel on or off in `config.json` → `alerts`. Right now only **Telegram** is on. To check that alerts reach you, go to **Actions → Send test alert → Run workflow**.
 
 ## Setup (no command line needed)
 

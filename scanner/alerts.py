@@ -122,16 +122,36 @@ def send_ntfy(text: str) -> bool:
         return False
 
 
+def channels_enabled() -> Dict[str, bool]:
+    """On/off switches from config.json -> "alerts" (all on if missing)."""
+    import json
+
+    path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config.json")
+    try:
+        with open(path, encoding="utf-8") as f:
+            cfg = json.load(f).get("alerts", {})
+    except (OSError, ValueError):
+        cfg = {}
+    return {k: bool(cfg.get(k, True)) for k in ("telegram", "email", "sms", "ntfy")}
+
+
 def deliver(subject: str, text: str, sms_parts: Optional[List[str]] = None) -> bool:
-    """Send one message through every configured channel. True if any succeeded."""
+    """Send one message through every configured + enabled channel. True if any succeeded."""
     import time
 
-    results = [send_telegram(text), send_email(subject, text)]
-    for i, part in enumerate(sms_parts or [text]):
-        results.append(send_sms(part))
-        if sms_parts and i < len(sms_parts) - 1:
-            time.sleep(3)  # helps the carrier deliver multi-part texts in order
-    results.append(send_ntfy(text))
+    on = channels_enabled()
+    results = []
+    if on["telegram"]:
+        results.append(send_telegram(text))
+    if on["email"]:
+        results.append(send_email(subject, text))
+    if on["sms"]:
+        for i, part in enumerate(sms_parts or [text]):
+            results.append(send_sms(part))
+            if sms_parts and i < len(sms_parts) - 1:
+                time.sleep(3)  # helps the carrier deliver multi-part texts in order
+    if on["ntfy"]:
+        results.append(send_ntfy(text))
     if not any(results):
         print("[alerts] WARNING: no alert channel delivered this message")
     return any(results)
