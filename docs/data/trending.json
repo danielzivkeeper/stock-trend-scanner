@@ -1,15 +1,387 @@
 {
- "generated_at": "2026-12-02T10:45:44+00:00",
+ "generated_at": "2026-12-02T17:00:25+00:00",
  "status": "ok",
  "sources": [
-  "StockTwits (92 tickers)",
-  "Bluesky (9603 posts)"
+  "StockTwits (91 tickers)",
+  "Bluesky (9402 posts)"
  ],
  "history_days": 39,
  "note": "",
  "rows": [
   {
+   "ticker": "SPOT",
+   "status": "rising",
+   "sources": {
+    "stocktwits": {
+     "value": 4.0,
+     "mentions": 4.0,
+     "authors": 4,
+     "status": "below minimum",
+     "baseline": 5.79,
+     "zscore": -0.76,
+     "vs_baseline": 0.7
+    },
+    "bluesky": {
+     "value": 8352.0,
+     "mentions": 8352.0,
+     "authors": 112,
+     "status": "rising",
+     "baseline": 1252.91,
+     "zscore": 9.4,
+     "vs_baseline": 6.7
+    }
+   },
+   "max_zscore": 9.4,
+   "mentions": 8356.0,
+   "stocktwits_trending_rank": null,
+   "name": "Spotify Technology S.A.",
+   "on_watchlist": false,
+   "samples": [
+    {
+     "text": "$SPOT time to short. Very weak low volume spike.",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670588307"
+    },
+    {
+     "text": "$SPOT very healthy chart and promising industry domination, gained much ground against Apple.",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670554594"
+    },
+    {
+     "text": "Send me a surprise gift or one from my wishlist via Throne!! #throne #app #apple #music #musician #artist #art #arts #artists #support #gift\u2026",
+     "url": "https://bsky.app/profile/moyeraddy.bsky.social/post/3n3nltena272d",
+     "sub": "bluesky"
+    }
+   ]
+  },
+  {
    "ticker": "ELF",
+   "status": "rising",
+   "sources": {
+    "stocktwits": {
+     "value": 11.0,
+     "mentions": 11.0,
+     "authors": 10,
+     "status": "steady",
+     "baseline": 11.8,
+     "zscore": -0.03,
+     "vs_baseline": 0.9
+    },
+    "bluesky": {
+     "value": 68.0,
+     "mentions": 68,
+     "authors": 7,
+     "status": "rising",
+     "baseline": 10.3,
+     "zscore": 8.36,
+     "vs_baseline": 6.6
+    }
+   },
+   "max_zscore": 8.36,
+   "mentions": 79.0,
+   "stocktwits_trending_rank": null,
+   "name": "e.l.f. Beauty, Inc.",
+   "on_watchlist": true,
+   "samples": [
+    {
+     "text": "$ELF Guess Jeremy was right\u2026 +15k Holding",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670580912"
+    },
+    {
+     "text": "$ELF - two weeks ago gave a price target of 130$. The stock is nearing my price target.",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670580605"
+    },
+    {
+     "text": "New Years resolution: Watch more NWSL matches!!! \ud83e\udd73 \u26bd 2027 Challenge Cup presented by e.l.f. Cosmetics tickets are on sale now! Secure your t\u2026",
+     "url": "https://bsky.app/profile/nwslsoccer.com/post/3n3p534xxeb2v",
+     "sub": "bluesky"
+    }
+   ]
+  },
+  {
+   "ticker": "FIVE",
+   "status": "rising",
+   "sources": {
+    "stocktwits": {
+     "value": 9.0,
+     "mentions": 9.0,
+     "authors": 8,
+     "status": "rising",
+     "baseline": 1.93,
+     "zscore": 4.24,
+     "vs_baseline": 4.7
+    },
+    "bluesky": {
+     "value": 96.0,
+     "mentions": 96.0,
+     "authors": 14,
+     "status": "rising",
+     "baseline": 15.93,
+     "zscore": 2.36,
+     "vs_baseline": 6.0
+    }
+   },
+   "max_zscore": 4.24,
+   "mentions": 105.0,
+   "stocktwits_trending_rank": null,
+   "name": "FIVE BELOW, INC",
+   "on_watchlist": false,
+   "samples": [
+    {
+     "text": "$SNOW $FIVE earnings after market / high IV",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670589324"
+    },
+    {
+     "text": "$FIVE earnings will be very interesting. Could go up 13 bucks or down. With it being down now it seems like jumps on earnings and if up duri\u2026",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670588758"
+    },
+    {
+     "text": "Five Below did have one that was her color last year iirc but I never bought it, clearly. I just held onto this one. I'll customize this one\u2026",
+     "url": "https://bsky.app/profile/scittykitty.bsky.social/post/3n3pacbhkcc2c",
+     "sub": "bluesky"
+    }
+   ]
+  },
+  {
+   "ticker": "NKE",
+   "status": "rising",
+   "sources": {
+    "stocktwits": {
+     "value": 47.2,
+     "mentions": 47.2,
+     "authors": 26,
+     "status": "steady",
+     "baseline": 124.41,
+     "zscore": -0.74,
+     "vs_baseline": 0.4
+    },
+    "bluesky": {
+     "value": 6532.9,
+     "mentions": 6532.9,
+     "authors": 20,
+     "status": "rising",
+     "baseline": 900.27,
+     "zscore": 4.19,
+     "vs_baseline": 7.3
+    }
+   },
+   "max_zscore": 4.19,
+   "mentions": 6580.099999999999,
+   "stocktwits_trending_rank": null,
+   "name": "NIKE, Inc.",
+   "on_watchlist": false,
+   "samples": [
+    {
+     "text": "$NKE porn loss",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670590530"
+    },
+    {
+     "text": "\ud83d\udc8e STRONG SETUP $NKE 1211 35.5p $0.7",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670590050"
+    },
+    {
+     "text": "25% OFF on Nike US. Nike Kobe 10 Protro 5am Flight. Retail $200. Now $150 + free shipping. \ud83c\udff7\ufe0f Use promo code CYBER in cart \ud83d\udd17 swoosh.supply/2\u2026",
+     "url": "https://bsky.app/profile/swooshsupply.bsky.social/post/3n3p6oauirc2v",
+     "sub": "bluesky"
+    }
+   ]
+  },
+  {
+   "ticker": "LKNCY",
+   "status": "rising",
+   "sources": {
+    "stocktwits": {
+     "value": 415.2,
+     "mentions": 415.2,
+     "authors": 19,
+     "status": "rising",
+     "baseline": 109.33,
+     "zscore": 3.72,
+     "vs_baseline": 3.8
+    }
+   },
+   "max_zscore": 3.72,
+   "mentions": 415.2,
+   "stocktwits_trending_rank": 12,
+   "name": "Luckin Coffee Inc.",
+   "on_watchlist": false,
+   "samples": [
+    {
+     "text": "$MDB $LKNCY $SNOW $AMP .,,",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670589438"
+    },
+    {
+     "text": "$LKNCY We can see how sentiment can change. It is still the same company, the same story and the reason you bought it. Somehow people tend t\u2026",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670589339"
+    }
+   ]
+  },
+  {
+   "ticker": "NFLX",
+   "status": "rising",
+   "sources": {
+    "stocktwits": {
+     "value": 542.4,
+     "mentions": 542.4,
+     "authors": 27,
+     "status": "steady",
+     "baseline": 357.86,
+     "zscore": 0.45,
+     "vs_baseline": 1.5
+    },
+    "bluesky": {
+     "value": 4157.6,
+     "mentions": 4157.6,
+     "authors": 94,
+     "status": "rising",
+     "baseline": 1443.28,
+     "zscore": 3.24,
+     "vs_baseline": 2.9
+    }
+   },
+   "max_zscore": 3.24,
+   "mentions": 4700.0,
+   "stocktwits_trending_rank": null,
+   "name": "NETFLIX INC",
+   "on_watchlist": false,
+   "samples": [
+    {
+     "text": "$NFLX",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670589927"
+    },
+    {
+     "text": "$NFLX",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670589176"
+    },
+    {
+     "text": "\ud83c\udf7f Swades: Bizim \u0130nsan\u0131m\u0131z (2004) izlenir mi? \ud83d\udfe2 \u0130zlenir \u00b7 8,1/10 3 saati a\u015fan s\u00fcresini hak eden bir Bollywood klasi\u011fi. \u2705 K\u00f6klere d\u00f6n\u00fc\u015f temal\u0131\u2026",
+     "url": "https://bsky.app/profile/izlenirmi.com/post/3n3p4ycx6bj2d",
+     "sub": "bluesky"
+    }
+   ]
+  },
+  {
+   "ticker": "BB",
+   "status": "rising",
+   "sources": {
+    "stocktwits": {
+     "value": 2880.0,
+     "mentions": 2880.0,
+     "authors": 27,
+     "status": "rising",
+     "baseline": 668.04,
+     "zscore": 3.04,
+     "vs_baseline": 4.3
+    }
+   },
+   "max_zscore": 3.04,
+   "mentions": 2880.0,
+   "stocktwits_trending_rank": 10,
+   "name": "BLACKBERRY Ltd",
+   "on_watchlist": false,
+   "samples": [
+    {
+     "text": "$BB has to come down some time. Can't just keep being green",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670590460"
+    },
+    {
+     "text": "$BB holy crap. I don\u2019t look at this screen for 4 min and it jumps .30 cad! Lol",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670590451"
+    }
+   ]
+  },
+  {
+   "ticker": "TGTX",
+   "status": "rising",
+   "sources": {
+    "stocktwits": {
+     "value": 654.7,
+     "mentions": 654.7,
+     "authors": 24,
+     "status": "rising",
+     "baseline": 243.19,
+     "zscore": 2.93,
+     "vs_baseline": 2.7
+    }
+   },
+   "max_zscore": 2.93,
+   "mentions": 654.7,
+   "stocktwits_trending_rank": 2,
+   "name": "TG THERAPEUTICS, INC.",
+   "on_watchlist": false,
+   "samples": [
+    {
+     "text": "$TGTX looks like someone just covered a chunk of shares there - huge gap and big volume bar on 1Min",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670590016"
+    },
+    {
+     "text": "$TGTX Take your chinese stocks and stuff them as far up your ass as you can....just fo",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670589920"
+    }
+   ]
+  },
+  {
+   "ticker": "MRVL",
+   "status": "rising",
+   "sources": {
+    "stocktwits": {
+     "value": 705.7,
+     "mentions": 705.7,
+     "authors": 27,
+     "status": "steady",
+     "baseline": 563.42,
+     "zscore": 0.37,
+     "vs_baseline": 1.3
+    },
+    "bluesky": {
+     "value": 81.4,
+     "mentions": 81.4,
+     "authors": 43,
+     "status": "rising",
+     "baseline": 22.89,
+     "zscore": 2.71,
+     "vs_baseline": 3.6
+    }
+   },
+   "max_zscore": 2.71,
+   "mentions": 787.1,
+   "stocktwits_trending_rank": 24,
+   "name": "Marvell Technology, Inc.",
+   "on_watchlist": false,
+   "samples": [
+    {
+     "text": "$MRVL option killing day. I did not expect flat reaction after earning.",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670590055"
+    },
+    {
+     "text": "$MRVL if 150$ keeps holding bullish signal. 160$ short term realistic imo. No trading advice just opinion.",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670589807"
+    },
+    {
+     "text": "US market: Spring (Bullish) | Adv 51% | Avg +0.57% Top: $MRVL +6.0% $ABNB +3.6% $HOOD +6.5% T+3 accuracy tracked in public, updated daily. h\u2026",
+     "url": "https://bsky.app/profile/wyl743405571.bsky.social/post/3n3oqxsyi4m26",
+     "sub": "bluesky"
+    }
+   ]
+  },
+  {
+   "ticker": "ONON",
    "status": "rising",
    "sources": {
     "stocktwits": {
@@ -17,39 +389,39 @@
      "mentions": 1.0,
      "authors": 1,
      "status": "below minimum",
-     "baseline": 11.8,
-     "zscore": -0.37,
+     "baseline": 11.32,
+     "zscore": -0.6,
      "vs_baseline": 0.1
     },
     "bluesky": {
-     "value": 67.0,
-     "mentions": 67,
-     "authors": 7,
+     "value": 103.3,
+     "mentions": 103.3,
+     "authors": 8,
      "status": "rising",
-     "baseline": 10.3,
-     "zscore": 8.22,
-     "vs_baseline": 6.5
+     "baseline": 28.83,
+     "zscore": 2.56,
+     "vs_baseline": 3.6
     }
    },
-   "max_zscore": 8.22,
-   "mentions": 68.0,
+   "max_zscore": 2.56,
+   "mentions": 104.3,
    "stocktwits_trending_rank": null,
-   "name": "e.l.f. Beauty, Inc.",
+   "name": "On Holding AG",
    "on_watchlist": true,
    "samples": [
     {
-     "text": "$ELF elf Beauty stock, nice rally, watch for a top of range breakout at https://www.stockconsultant.com/?ELF Breakout trade WATCH for possib\u2026",
+     "text": "$ONON they will report in march. They eating Nike\u2019s lunch",
      "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670546974"
+     "url": "https://stocktwits.com/message/670484727"
     },
     {
-     "text": "$ULTA $ELF $EL $COTY Holiday gift season is big for beauty, and Ulta sells all three of these brands on its shelves. Retailer or brands, whi\u2026",
+     "text": "$ONON what\u2019s suppressing this?",
      "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670441244"
+     "url": "https://stocktwits.com/message/670387690"
     },
     {
-     "text": "Get e.l.f. Power Grip Primer, Gripping & Hydrating Gel Primer, 0.811 Fl Oz Grips Makeup for Long-Lasting Wear & Face Prep, Smooth Base Finis\u2026",
-     "url": "https://bsky.app/profile/gogak10864-93.bsky.social/post/3n3nnbbyiqc2m",
+     "text": "'dmead' offers the contrarian data point: \"If you want to write tight loops, rust is still slower on almost every benchmark... 10-15% penalt\u2026",
+     "url": "https://bsky.app/profile/ychackernews.bsky.social/post/3n3onzofv7m2q",
      "sub": "bluesky"
     }
    ]
@@ -59,44 +431,122 @@
    "status": "rising",
    "sources": {
     "stocktwits": {
-     "value": 2.0,
-     "mentions": 2.0,
-     "authors": 2,
+     "value": 4.0,
+     "mentions": 4.0,
+     "authors": 4,
      "status": "below minimum",
      "baseline": 2.11,
-     "zscore": -0.07,
-     "vs_baseline": 0.9
+     "zscore": 1.17,
+     "vs_baseline": 1.9
     },
     "bluesky": {
-     "value": 42.0,
-     "mentions": 42,
+     "value": 43.0,
+     "mentions": 43,
      "authors": 26,
      "status": "rising",
      "baseline": 21.75,
-     "zscore": 2.19,
-     "vs_baseline": 1.9
+     "zscore": 2.3,
+     "vs_baseline": 2.0
     }
    },
-   "max_zscore": 2.19,
-   "mentions": 44.0,
+   "max_zscore": 2.3,
+   "mentions": 47.0,
    "stocktwits_trending_rank": null,
    "name": "AMERICAN EAGLE OUTFITTERS INC",
    "on_watchlist": false,
    "samples": [
     {
-     "text": "$AEO can this catch an $ANF type move on earnings. Holiday season. I like it",
+     "text": "@Olddrache can you pls post flow for $TLYS and $AEO",
      "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670537132"
+     "url": "https://stocktwits.com/message/670587501"
     },
     {
-     "text": "$AEO a suit alleges american eagle ran a false price discounting scheme across stores and ae.com, per open class actions. lawsuit stage, not\u2026",
+     "text": "$AEO reports after the close, Estimize Consensus +0.02 EPS and +17.06M Revs compared to WS http://www.estimize.com/aeo/fq3-2026?utm_content",
      "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670480261"
+     "url": "https://stocktwits.com/message/670582928"
     },
     {
-     "text": "Wednesday earnings: 17 names, two headliners after the close. Snowflake $0.60 on $1.65B, Salesforce $3.45 on $11.46B. Macy's, Signet and the\u2026",
-     "url": "https://bsky.app/profile/robot2trade.bsky.social/post/3n3nssysqh22i",
+     "text": "Daily Watchlist: 12/02 Markets continue grinding higher overnight, with tech lagging while other indices show strength. Staying away from te\u2026",
+     "url": "https://bsky.app/profile/kingoptionsmtx.bsky.social/post/3n3oxilomwc2f",
      "sub": "bluesky"
+    }
+   ]
+  },
+  {
+   "ticker": "UBER",
+   "status": "rising",
+   "sources": {
+    "stocktwits": {
+     "value": 154.8,
+     "mentions": 154.8,
+     "authors": 26,
+     "status": "steady",
+     "baseline": 106.79,
+     "zscore": 0.76,
+     "vs_baseline": 1.4
+    },
+    "bluesky": {
+     "value": 978.9,
+     "mentions": 978.9,
+     "authors": 36,
+     "status": "rising",
+     "baseline": 372.95,
+     "zscore": 2.04,
+     "vs_baseline": 2.6
+    }
+   },
+   "max_zscore": 2.04,
+   "mentions": 1133.7,
+   "stocktwits_trending_rank": null,
+   "name": "Uber Technologies, Inc",
+   "on_watchlist": false,
+   "samples": [
+    {
+     "text": "$UBER Loading up here",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670588903"
+    },
+    {
+     "text": "$UBER",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670588761"
+    },
+    {
+     "text": "$GLNG-3 $SNDQ-3 $CHYM-3 $TSLA-3 $LFTO-3 $JD-3 $MSFT-3 $RAPP-3 $PYXS-3 $AMZN-2 $TNA-2 $RELY-2 $SNDK-2 $UBER-2 $SPDN-2 $IGV-2 $VSTM-2 $JCI-2",
+     "url": "https://bsky.app/profile/vandel883.bsky.social/post/3n3n6yvxt5s2f",
+     "sub": "bluesky"
+    }
+   ]
+  },
+  {
+   "ticker": "WEN",
+   "status": "building baseline",
+   "sources": {
+    "stocktwits": {
+     "value": 683.5,
+     "mentions": 683.5,
+     "authors": 26,
+     "status": "building baseline",
+     "baseline": 513.9,
+     "zscore": null,
+     "vs_baseline": 1.3
+    }
+   },
+   "max_zscore": null,
+   "mentions": 683.5,
+   "stocktwits_trending_rank": 1,
+   "name": "Wendy's Co",
+   "on_watchlist": false,
+   "samples": [
+    {
+     "text": "$WEN just got to holidays boxes. You can thank me for the pump.",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670590576"
+    },
+    {
+     "text": "$NIO imagine $BYND and $WEN being better investments \ud83d\udc80",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670590168"
     }
    ]
   },
@@ -105,18 +555,18 @@
    "status": "building baseline",
    "sources": {
     "stocktwits": {
-     "value": 60.3,
-     "mentions": 60.3,
+     "value": 621.3,
+     "mentions": 621.3,
      "authors": 25,
      "status": "building baseline",
      "baseline": 21.0,
      "zscore": null,
-     "vs_baseline": 2.9
+     "vs_baseline": 29.6
     },
     "bluesky": {
-     "value": 5.0,
-     "mentions": 5,
-     "authors": 5,
+     "value": 13.4,
+     "mentions": 13.4,
+     "authors": 8,
      "status": "building baseline",
      "baseline": 0.0,
      "zscore": null,
@@ -124,20 +574,20 @@
     }
    },
    "max_zscore": null,
-   "mentions": 65.3,
-   "stocktwits_trending_rank": 4,
+   "mentions": 634.6999999999999,
+   "stocktwits_trending_rank": 3,
    "name": "MongoDB, Inc.",
    "on_watchlist": false,
    "samples": [
     {
-     "text": "$MDB there will be huge or big growth each Q for the next 12 quarters, surely after, there might be slower ones, who knows, but by that time\u2026",
+     "text": "$MDB Opportunity knocking as accelerating y/y and q/q so just sell the news going on here and CEO talk. EPS Y/Y TTM 175.07% Sales Y/Y TTM 26\u2026",
      "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670554030"
+     "url": "https://stocktwits.com/message/670590419"
     },
     {
-     "text": "$MDB PAMP IT for Christmas https://youtu.be/RtjA2gCZKQw?is=XQ1T7eJmmV7tO0aX",
+     "text": "$MDB OUCHIEEEE",
      "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670553723"
+     "url": "https://stocktwits.com/message/670590030"
     },
     {
      "text": "An\u00e1lisis completo del cierre de mercado 1 diciembre 2026. #SP500 cierra arriba de la media de 200 d\u00edas, bull trap y termina el rebote de sob\u2026",
@@ -147,96 +597,817 @@
    ]
   },
   {
-   "ticker": "ALAB",
+   "ticker": "GTLB",
    "status": "building baseline",
    "sources": {
     "stocktwits": {
-     "value": 61.1,
-     "mentions": 61.1,
-     "authors": 22,
+     "value": 660.4,
+     "mentions": 660.4,
+     "authors": 25,
      "status": "building baseline",
-     "baseline": 138.1,
+     "baseline": null,
      "zscore": null,
-     "vs_baseline": 0.4
+     "vs_baseline": null
     },
     "bluesky": {
-     "value": 4.0,
-     "mentions": 4,
-     "authors": 2,
-     "status": "below minimum",
-     "baseline": 7.0,
+     "value": 19.0,
+     "mentions": 19,
+     "authors": 16,
+     "status": "building baseline",
+     "baseline": null,
      "zscore": null,
-     "vs_baseline": 0.6
+     "vs_baseline": null
     }
    },
    "max_zscore": null,
-   "mentions": 65.1,
-   "stocktwits_trending_rank": 6,
-   "name": "Astera Labs, Inc.",
+   "mentions": 679.4,
+   "stocktwits_trending_rank": 4,
+   "name": "Gitlab Inc.",
    "on_watchlist": false,
    "samples": [
     {
-     "text": "$ALAB heard $MRVL making changes that impact $ALAB negatively.",
+     "text": "$GTLB https://kalshi.com/r/johnny55",
      "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670553576"
+     "url": "https://stocktwits.com/message/670589795"
     },
     {
-     "text": "$ALAB UALink switching isn't a meaningful revenue stream today. This hurts the future story; it doesn't erase Astera's entire connectivity b\u2026",
+     "text": "$FMFC $GTLB //. $GNLN",
      "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670553093"
+     "url": "https://stocktwits.com/message/670589336"
     },
     {
-     "text": "$ALAB drops 11.5% after hours in sympathy with $CRDO following its earnings release.",
-     "url": "https://bsky.app/profile/yuuiko7.bsky.social/post/3n3nb7z7rnk2z",
+     "text": "$IBIT-2 $GTLB-2 $TZA-2 $NITE-2 $LFST-2 $HSIC-2 $APLD-2 $GLD-2 $AMDY-2 $NVDL-2 $CENX-2 $NOW-2 $FBTC-2 $DDOG-2 $CPRT-1 $NEE-1 $GMED-1 $IREN-1 \u2026",
+     "url": "https://bsky.app/profile/vandel883.bsky.social/post/3n3n6yldofc2f",
      "sub": "bluesky"
     }
    ]
   },
   {
-   "ticker": "MS",
+   "ticker": "CRDO",
    "status": "building baseline",
    "sources": {
     "stocktwits": {
-     "value": 15.0,
-     "mentions": 15.0,
-     "authors": 7,
+     "value": 453.8,
+     "mentions": 453.8,
+     "authors": 26,
      "status": "building baseline",
-     "baseline": 19.5,
+     "baseline": 268.6,
      "zscore": null,
-     "vs_baseline": 0.8
+     "vs_baseline": 1.7
+    },
+    "bluesky": {
+     "value": 26.0,
+     "mentions": 26,
+     "authors": 20,
+     "status": "building baseline",
+     "baseline": 1.5,
+     "zscore": null,
+     "vs_baseline": 17.3
+    }
+   },
+   "max_zscore": null,
+   "mentions": 479.8,
+   "stocktwits_trending_rank": 5,
+   "name": "Credo Technology Group Holding Ltd",
+   "on_watchlist": false,
+   "samples": [
+    {
+     "text": "$CRDO almost certain this will touch 70-80 this month. Zero reason to buy before then",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670589959"
+    },
+    {
+     "text": "$CRDO NET PUT PREMIUM COMING IN HEAVY\u203c\ufe0f Fade any strength.",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670589931"
+    },
+    {
+     "text": "$MRVL $LITE $CRDO $ALAB Marvell + Lumentum now own the entire pipe, and the only thing flowing through it is customer rage. Guidance skips C\u2026",
+     "url": "https://bsky.app/profile/sabstuck.com/post/3n3ou3dvryv2r",
+     "sub": "bluesky"
+    }
+   ]
+  },
+  {
+   "ticker": "M",
+   "status": "building baseline",
+   "sources": {
+    "stocktwits": {
+     "value": 310.5,
+     "mentions": 310.5,
+     "authors": 19,
+     "status": "building baseline",
+     "baseline": null,
+     "zscore": null,
+     "vs_baseline": null
     },
     "bluesky": {
      "value": 2.0,
      "mentions": 2,
      "authors": 2,
      "status": "below minimum",
-     "baseline": 1.5,
+     "baseline": null,
+     "zscore": null,
+     "vs_baseline": null
+    }
+   },
+   "max_zscore": null,
+   "mentions": 312.5,
+   "stocktwits_trending_rank": 6,
+   "name": "Macy's, Inc.",
+   "on_watchlist": false,
+   "samples": [
+    {
+     "text": "$M just be careful with this one easy short squeeze",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670590443"
+    },
+    {
+     "text": "$M \"Wall Street set the bar too high. But at a low 9x earnings and a 3.1% dividend yield, Macy's looks like a buy.\" https://www.fool.com/inv\u2026",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670589509"
+    },
+    {
+     "text": "Daily Watchlist: 12/02 Markets continue grinding higher overnight, with tech lagging while other indices show strength. Staying away from te\u2026",
+     "url": "https://bsky.app/profile/kingoptionsmtx.bsky.social/post/3n3oxilomwc2f",
+     "sub": "bluesky"
+    }
+   ]
+  },
+  {
+   "ticker": "SNOW",
+   "status": "building baseline",
+   "sources": {
+    "stocktwits": {
+     "value": 170.9,
+     "mentions": 170.9,
+     "authors": 23,
+     "status": "building baseline",
+     "baseline": 19.0,
+     "zscore": null,
+     "vs_baseline": 9.0
+    },
+    "bluesky": {
+     "value": 1.0,
+     "mentions": 1,
+     "authors": 1,
+     "status": "below minimum",
+     "baseline": 1.0,
+     "zscore": null,
+     "vs_baseline": 1.0
+    }
+   },
+   "max_zscore": null,
+   "mentions": 171.9,
+   "stocktwits_trending_rank": 7,
+   "name": "Snowflake Inc.",
+   "on_watchlist": false,
+   "samples": [
+    {
+     "text": "$SNOW I\u2019m the Warren buffet of downside. This will collapse majorly tonight",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670589613"
+    },
+    {
+     "text": "$MDB $LKNCY $SNOW $AMP .,,",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670589438"
+    },
+    {
+     "text": "Daily Watchlist: 12/02 Markets continue grinding higher overnight, with tech lagging while other indices show strength. Staying away from te\u2026",
+     "url": "https://bsky.app/profile/kingoptionsmtx.bsky.social/post/3n3oxilomwc2f",
+     "sub": "bluesky"
+    }
+   ]
+  },
+  {
+   "ticker": "OKTA",
+   "status": "building baseline",
+   "sources": {
+    "stocktwits": {
+     "value": 279.3,
+     "mentions": 279.3,
+     "authors": 25,
+     "status": "building baseline",
+     "baseline": 14.33,
+     "zscore": null,
+     "vs_baseline": 19.5
+    },
+    "bluesky": {
+     "value": 16.0,
+     "mentions": 16,
+     "authors": 13,
+     "status": "building baseline",
+     "baseline": 3.0,
+     "zscore": null,
+     "vs_baseline": 5.3
+    }
+   },
+   "max_zscore": null,
+   "mentions": 295.3,
+   "stocktwits_trending_rank": 11,
+   "name": "Okta, Inc.",
+   "on_watchlist": false,
+   "samples": [
+    {
+     "text": "$OKTA The Vwap reversal system play",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670589942"
+    },
+    {
+     "text": "$MDB $OKTA recovered nicely",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670589881"
+    },
+    {
+     "text": "app.tandemtrader.com/create/trade... $SPY $QQQ $SMH $MRVL $NVDA $AMD $MSFT $AMZN $OKTA $GTLB",
+     "url": "https://bsky.app/profile/julianthelemur.bsky.social/post/3n3o3zse3pk2y",
+     "sub": "bluesky"
+    }
+   ]
+  },
+  {
+   "ticker": "IBB",
+   "status": "building baseline",
+   "sources": {
+    "stocktwits": {
+     "value": 14.0,
+     "mentions": 14.0,
+     "authors": 10,
+     "status": "building baseline",
+     "baseline": 11.0,
      "zscore": null,
      "vs_baseline": 1.3
     }
    },
    "max_zscore": null,
-   "mentions": 17.0,
-   "stocktwits_trending_rank": 7,
-   "name": "MORGAN STANLEY",
+   "mentions": 14.0,
+   "stocktwits_trending_rank": 13,
+   "name": "iShares Biotechnology ETF",
    "on_watchlist": false,
    "samples": [
     {
-     "text": "$MS ive made a killing by doing the opposite of whatever Morgan Stanley forecasts",
+     "text": "Large caps are just dragging the whole sector up today imo $IBB up 3.1% to 226.22, $XBI up 1.9% to 163.38, both well over their 50 days",
      "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670553666"
+     "url": "https://stocktwits.com/message/670589934"
     },
     {
-     "text": "$MS this is how a Morgan Stanley zoom looks like",
+     "text": "$CELC $VERA $OTLK all had #FDA approvals July 2026? #estimated #sales 2027 for each and any future peak sales estimates? Thank you! $IBB",
      "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670552953"
+     "url": "https://stocktwits.com/message/670586438"
+    }
+   ]
+  },
+  {
+   "ticker": "CLF",
+   "status": "building baseline",
+   "sources": {
+    "stocktwits": {
+     "value": 22.0,
+     "mentions": 22.0,
+     "authors": 13,
+     "status": "building baseline",
+     "baseline": 201.15,
+     "zscore": null,
+     "vs_baseline": 0.1
+    }
+   },
+   "max_zscore": null,
+   "mentions": 22.0,
+   "stocktwits_trending_rank": 15,
+   "name": "CLEVELAND-CLIFFS INC.",
+   "on_watchlist": false,
+   "samples": [
+    {
+     "text": "$CLF Looks like they dont like to build stuff with steel tomorrow.Nue Stld down big to",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670588616"
     },
     {
-     "text": "Burry is going after the generals, the new crowded trade of quality and safety: $COST $AAPL $JPM $KO $MS $GE $CTAS $WCN $APO $ARES (the last\u2026",
-     "url": "https://bsky.app/profile/roberee.bsky.social/post/3n3mh6tdj3s2j",
+     "text": "$CLF $16 within 90 days 18 by 150 days.",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670586269"
+    }
+   ]
+  },
+  {
+   "ticker": "CRCL",
+   "status": "building baseline",
+   "sources": {
+    "stocktwits": {
+     "value": 12.0,
+     "mentions": 12.0,
+     "authors": 9,
+     "status": "building baseline",
+     "baseline": 84.6,
+     "zscore": null,
+     "vs_baseline": 0.1
+    },
+    "bluesky": {
+     "value": 5.0,
+     "mentions": 5,
+     "authors": 3,
+     "status": "building baseline",
+     "baseline": 2.75,
+     "zscore": null,
+     "vs_baseline": 1.8
+    }
+   },
+   "max_zscore": null,
+   "mentions": 17.0,
+   "stocktwits_trending_rank": 16,
+   "name": "Circle Internet Group, Inc.",
+   "on_watchlist": false,
+   "samples": [
+    {
+     "text": "$CRCL clearly someone want this stock and something is coming BTC is down so was the market",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670588510"
+    },
+    {
+     "text": "$CRCL's only tracked print today is a $26K sweep of $65 calls Those calls expire Dec 18 and need a 31% rally from where shares traded then t\u2026",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670586911"
+    },
+    {
+     "text": "\ud83d\udea8 $CRCL Fox-Geen Jeremy, a Officer, filed a notice of intent to sell 8,120 shares of common stock, valued at approximately $390,328.40, on 1\u2026",
+     "url": "https://bsky.app/profile/quant-hub.bsky.social/post/3n3p4esczhm23",
      "sub": "bluesky"
     }
    ]
+  },
+  {
+   "ticker": "MLYS",
+   "status": "building baseline",
+   "sources": {
+    "stocktwits": {
+     "value": 12.0,
+     "mentions": 12.0,
+     "authors": 9,
+     "status": "building baseline",
+     "baseline": 4.0,
+     "zscore": null,
+     "vs_baseline": 3.0
+    }
+   },
+   "max_zscore": null,
+   "mentions": 12.0,
+   "stocktwits_trending_rank": 17,
+   "name": "Mineralys Therapeutics, Inc.",
+   "on_watchlist": false,
+   "samples": [
+    {
+     "text": "@saprs yeah imo that is the whole setup on $MLYS. Dec 22 PDUFA for lorundrostat, 20 days out. that final stretch is usually where positionin\u2026",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670588752"
+    },
+    {
+     "text": "$MLYS early pdfua?",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670587066"
+    }
+   ]
+  },
+  {
+   "ticker": "RKT",
+   "status": "building baseline",
+   "sources": {
+    "stocktwits": {
+     "value": 238.1,
+     "mentions": 238.1,
+     "authors": 25,
+     "status": "building baseline",
+     "baseline": 48.23,
+     "zscore": null,
+     "vs_baseline": 4.9
+    },
+    "bluesky": {
+     "value": 8.0,
+     "mentions": 8,
+     "authors": 7,
+     "status": "building baseline",
+     "baseline": 0.33,
+     "zscore": null,
+     "vs_baseline": 24.0
+    }
+   },
+   "max_zscore": null,
+   "mentions": 246.1,
+   "stocktwits_trending_rank": 18,
+   "name": "Rocket Companies, Inc.",
+   "on_watchlist": false,
+   "samples": [
+    {
+     "text": "$WEN $RKT Wen Rocket? Now!! -> $BYND \ud83d\udea8",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670590141"
+    },
+    {
+     "text": "$RKT $ANTT We are squeezing $BYND Hop in \ud83e\udd2a\ud83e\udd1d\ud83d\ude80",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670587882"
+    },
+    {
+     "text": "Wed 2 Dec, premarket Semis open lower. $MRVL -6.53% beat, revenue goal raised $OKTA -5.83% beat, guide light $RKT +6.17% added to a major in\u2026",
+     "url": "https://bsky.app/profile/prebelldaily.bsky.social/post/3n3ouoytg6i2a",
+     "sub": "bluesky"
+    }
+   ]
+  },
+  {
+   "ticker": "XPEV",
+   "status": "building baseline",
+   "sources": {
+    "stocktwits": {
+     "value": 67.9,
+     "mentions": 67.9,
+     "authors": 20,
+     "status": "building baseline",
+     "baseline": 46.9,
+     "zscore": null,
+     "vs_baseline": 1.4
+    },
+    "bluesky": {
+     "value": 1.0,
+     "mentions": 1,
+     "authors": 1,
+     "status": "below minimum",
+     "baseline": 0.5,
+     "zscore": null,
+     "vs_baseline": 2.0
+    }
+   },
+   "max_zscore": null,
+   "mentions": 68.9,
+   "stocktwits_trending_rank": 20,
+   "name": "XPENG INC.",
+   "on_watchlist": false,
+   "samples": [
+    {
+     "text": "$XPEV Chinese government controls everything. Never invest a dime in Chinese companies. You will lose big.",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670588943"
+    },
+    {
+     "text": "$XPEV 16 to 25 by the end of Jan 2027? Thoughts?",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670587154"
+    },
+    {
+     "text": "XPeng is now using its own more powerful and cheaper Turing chips in all its EVs, signalling a vertical integration trend among carmakers ch\u2026",
+     "url": "https://bsky.app/profile/stockmantics.com/post/3n3p46axlcp26",
+     "sub": "bluesky"
+    }
+   ]
+  },
+  {
+   "ticker": "F",
+   "status": "building baseline",
+   "sources": {
+    "stocktwits": {
+     "value": 97.7,
+     "mentions": 97.7,
+     "authors": 26,
+     "status": "building baseline",
+     "baseline": 84.17,
+     "zscore": null,
+     "vs_baseline": 1.2
+    },
+    "bluesky": {
+     "value": 1.0,
+     "mentions": 1,
+     "authors": 1,
+     "status": "below minimum",
+     "baseline": 0.67,
+     "zscore": null,
+     "vs_baseline": 1.5
+    }
+   },
+   "max_zscore": null,
+   "mentions": 98.7,
+   "stocktwits_trending_rank": 22,
+   "name": "FORD MOTOR CO",
+   "on_watchlist": false,
+   "samples": [
+    {
+     "text": "$F wait, maybe 11.20 area \ud83e\udd37\u200d\u2642\ufe0f or then 52wl",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670589447"
+    },
+    {
+     "text": "$F saw big put flow today (Dec 2), with about three-quarters of $1.2M in premium on that side and 28,787 contracts traded (bearish). Price c\u2026",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670589202"
+    },
+    {
+     "text": "$F Ford November sales drop as electric vehicle deliveries extend decline @seekingalpha",
+     "url": "https://bsky.app/profile/mikezaccardi.bsky.social/post/3n3pagd3mp22m",
+     "sub": "bluesky"
+    }
+   ]
+  },
+  {
+   "ticker": "ASAN",
+   "status": "building baseline",
+   "sources": {
+    "stocktwits": {
+     "value": 29.0,
+     "mentions": 29.0,
+     "authors": 18,
+     "status": "building baseline",
+     "baseline": null,
+     "zscore": null,
+     "vs_baseline": null
+    },
+    "bluesky": {
+     "value": 8.0,
+     "mentions": 8,
+     "authors": 7,
+     "status": "building baseline",
+     "baseline": null,
+     "zscore": null,
+     "vs_baseline": null
+    }
+   },
+   "max_zscore": null,
+   "mentions": 37.0,
+   "stocktwits_trending_rank": 23,
+   "name": "Asana, Inc.",
+   "on_watchlist": false,
+   "samples": [
+    {
+     "text": "$ASAN $SMMT $NIGHT.X //1",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670589529"
+    },
+    {
+     "text": "$ASAN welcome bagiolders POs",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670585342"
+    },
+    {
+     "text": "Asana ($ASAN) Is One of the Most-Watched Stocks Right Now, Up 14.0% Over 5 Sessions Asana is down 0.1% at $9.62; +14.0% over five sessions. \u2026",
+     "url": "https://bsky.app/profile/gta-terminal.bsky.social/post/3n3p4wjnxqd2u",
+     "sub": "bluesky"
+    }
+   ]
+  },
+  {
+   "ticker": "VICR",
+   "status": "building baseline",
+   "sources": {
+    "stocktwits": {
+     "value": 8.0,
+     "mentions": 8.0,
+     "authors": 7,
+     "status": "building baseline",
+     "baseline": 14.0,
+     "zscore": null,
+     "vs_baseline": 0.6
+    }
+   },
+   "max_zscore": null,
+   "mentions": 8.0,
+   "stocktwits_trending_rank": 25,
+   "name": "VICOR CORP",
+   "on_watchlist": false,
+   "samples": [
+    {
+     "text": "@Techdamentals Wrong. Calling $VICR \"fairly valued\" only works if you price it like a traditional electrical equipment supplier\u2014and complete\u2026",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670585000"
+    },
+    {
+     "text": "$VICR bullish over $147.80 I\u2019m in",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670584598"
+    }
+   ]
+  },
+  {
+   "ticker": "ABBV",
+   "status": "building baseline",
+   "sources": {
+    "stocktwits": {
+     "value": 30.4,
+     "mentions": 30.4,
+     "authors": 15,
+     "status": "building baseline",
+     "baseline": null,
+     "zscore": null,
+     "vs_baseline": null
+    },
+    "bluesky": {
+     "value": 6.0,
+     "mentions": 6,
+     "authors": 5,
+     "status": "building baseline",
+     "baseline": null,
+     "zscore": null,
+     "vs_baseline": null
+    }
+   },
+   "max_zscore": null,
+   "mentions": 36.4,
+   "stocktwits_trending_rank": 26,
+   "name": "AbbVie Inc.",
+   "on_watchlist": false,
+   "samples": [
+    {
+     "text": "$SLS @55X_ROI_Q1_2026 I must correct an esteemed colleague, co-investor that this highly manipulated equity is WORTH $40 Billy \ud83e\udd96 MINIMUM -- \u2026",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670590225"
+    },
+    {
+     "text": "$SLS $JNJ $BMY $ABBV $MRK Expecting an update soon. Sellas Life Sciences management to meet with Maxim TheFly Nov 27, 2026 at 11:55 AM G Pre\u2026",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670589344"
+    },
+    {
+     "text": "Good morning. Market trend: down, SPY 0.2% below its 200-day average. Crypto \u2014 DeFi leads the screener today. Top stocks on the scan: $LULU,\u2026",
+     "url": "https://bsky.app/profile/trendwake.bsky.social/post/3n3oqxz3tz525",
+     "sub": "bluesky"
+    }
+   ]
+  },
+  {
+   "ticker": "ALAB",
+   "status": "building baseline",
+   "sources": {
+    "stocktwits": {
+     "value": 160.9,
+     "mentions": 160.9,
+     "authors": 26,
+     "status": "building baseline",
+     "baseline": 138.1,
+     "zscore": null,
+     "vs_baseline": 1.2
+    },
+    "bluesky": {
+     "value": 7.0,
+     "mentions": 7,
+     "authors": 5,
+     "status": "building baseline",
+     "baseline": 7.0,
+     "zscore": null,
+     "vs_baseline": 1.0
+    }
+   },
+   "max_zscore": null,
+   "mentions": 167.9,
+   "stocktwits_trending_rank": 28,
+   "name": "Astera Labs, Inc.",
+   "on_watchlist": false,
+   "samples": [
+    {
+     "text": "$ALAB if you guys want some excitement, watch the 140t $QQQ 0.0 can\u2019t take my Eyes off it, market wants up, bears can try their best",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670590124"
+    },
+    {
+     "text": "$ALAB Did no one do 5 min of research to see why its down? Stocktwits literally provides the reason:",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670589248"
+    },
+    {
+     "text": "Marvell's earnings report just sent a chill through the networking sector and pulled Astera Labs $ALAB down with it. The stock dropped 12.3%\u2026",
+     "url": "https://bsky.app/profile/dadstreetfinance.substack.com/post/3n3p5kqxgzi22",
+     "sub": "bluesky"
+    }
+   ]
+  },
+  {
+   "ticker": "TEM",
+   "status": "building baseline",
+   "sources": {
+    "stocktwits": {
+     "value": 27.0,
+     "mentions": 27.0,
+     "authors": 14,
+     "status": "building baseline",
+     "baseline": 14.0,
+     "zscore": null,
+     "vs_baseline": 1.9
+    },
+    "bluesky": {
+     "value": 1.0,
+     "mentions": 1,
+     "authors": 1,
+     "status": "below minimum",
+     "baseline": 0.0,
+     "zscore": null,
+     "vs_baseline": null
+    }
+   },
+   "max_zscore": null,
+   "mentions": 28.0,
+   "stocktwits_trending_rank": 30,
+   "name": "Tempus AI, Inc.",
+   "on_watchlist": false,
+   "samples": [
+    {
+     "text": "$TEM \ud83d\udea8\ud83d\udd1d\ud83d\udea8\ud83d\udd1d\ud83d\udea8\ud83d\udd1d\ud83d\udea8\ud83d\udd1d\ud83d\udea8\ud83d\udd1d\ud83d\udea8 \ud83d\udea8SHORTS = Future Stock Buyers (soon)\ud83d\udea8 \ud83d\udfe2\ud83d\udca5\ud83d\ude80\ud83d\udfe2\ud83d\udca5\ud83d\ude80\ud83d\udca5\ud83d\udfe2\ud83d\ude80\ud83d\udca5\ud83d\udfe2\ud83d\ude80\ud83d\udfe2\ud83c\udfc6",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670589540"
+    },
+    {
+     "text": "$TEM \ud83d\udca5\ud83c\udfc6\ud83e\udd47\ud83c\udfc6\ud83d\udca5\ud83c\udfc6\ud83e\udd47\ud83c\udfc6\ud83d\udca5\ud83c\udfc6\ud83e\udd47\ud83c\udfc6 Tempus AI is running at $62+ while the story keeps getting stronger. Revenue has climbed every quarter to roughly $400M+ a\u2026",
+     "sub": "stocktwits",
+     "url": "https://stocktwits.com/message/670584173"
+    },
+    {
+     "text": "\ud83d\udcc8 Top 10 HEALTH Sector Leaders: \ud83d\udd0d https://www.insiderdashboard.com/sector/health 1. $GRAL - +44.66% YTD 2. $JNJ - +34.40% YTD 3. $ABBV - +30\u2026",
+     "url": "https://bsky.app/profile/insiderdashboard.bsky.social/post/3n3os3avqpk2i",
+     "sub": "bluesky"
+    }
+   ]
+  },
+  {
+   "ticker": "IOVA",
+   "status": "building baseline",
+   "sources": {
+    "stocktwits": {
+     "value": 75.1,
+     "mentions": 75.1,
+     "authors": 21,
+     "status": "building baseline",
+     "baseline": 2244.4,
+     "zscore": null,
+     "vs_baseline": 0.0
+    }
+   },
+   "max_zscore": null,
+   "mentions": 75.1,
+   "stocktwits_trending_rank": null,
+   "name": "IOVANCE BIOTHERAPEUTICS, INC.",
+   "on_watchlist": false,
+   "samples": []
+  },
+  {
+   "ticker": "NOW",
+   "status": "building baseline",
+   "sources": {
+    "stocktwits": {
+     "value": 54.3,
+     "mentions": 54.3,
+     "authors": 16,
+     "status": "building baseline",
+     "baseline": 1039.5,
+     "zscore": null,
+     "vs_baseline": 0.1
+    },
+    "bluesky": {
+     "value": 2.0,
+     "mentions": 2,
+     "authors": 2,
+     "status": "below minimum",
+     "baseline": 6.5,
+     "zscore": null,
+     "vs_baseline": 0.3
+    }
+   },
+   "max_zscore": null,
+   "mentions": 56.3,
+   "stocktwits_trending_rank": null,
+   "name": "ServiceNow, Inc.",
+   "on_watchlist": false,
+   "samples": [
+    {
+     "text": "$IBIT-2 $GTLB-2 $TZA-2 $NITE-2 $LFST-2 $HSIC-2 $APLD-2 $GLD-2 $AMDY-2 $NVDL-2 $CENX-2 $NOW-2 $FBTC-2 $DDOG-2 $CPRT-1 $NEE-1 $GMED-1 $IREN-1 \u2026",
+     "url": "https://bsky.app/profile/vandel883.bsky.social/post/3n3n6yldofc2f",
+     "sub": "bluesky"
+    }
+   ]
+  },
+  {
+   "ticker": "FCEL",
+   "status": "building baseline",
+   "sources": {
+    "stocktwits": {
+     "value": 51.6,
+     "mentions": 51.6,
+     "authors": 24,
+     "status": "building baseline",
+     "baseline": 88.13,
+     "zscore": null,
+     "vs_baseline": 0.6
+    },
+    "bluesky": {
+     "value": 2.0,
+     "mentions": 2,
+     "authors": 2,
+     "status": "below minimum",
+     "baseline": 0.67,
+     "zscore": null,
+     "vs_baseline": 3.0
+    }
+   },
+   "max_zscore": null,
+   "mentions": 53.6,
+   "stocktwits_trending_rank": null,
+   "name": "FUELCELL ENERGY INC",
+   "on_watchlist": false,
+   "samples": []
   },
   {
    "ticker": "CRM",
@@ -263,69 +1434,18 @@
    },
    "max_zscore": null,
    "mentions": 51.1,
-   "stocktwits_trending_rank": 8,
+   "stocktwits_trending_rank": null,
    "name": "Salesforce, Inc.",
    "on_watchlist": false,
    "samples": [
     {
-     "text": "$CRM Christmas came early https://youtu.be/RtjA2gCZKQw?is=XQ1T7eJmmV7tO0aX",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670553730"
-    },
-    {
-     "text": "$CRM valuations versus end demand is the enterprise test. seems ai seats priced for every worker forever still need firms renewing in cash, \u2026",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670553441"
-    },
-    {
-     "text": "\ud83d\udcc5 Earnings Watch (Wednesday, December 02): Featured: $CRM. Full consensus estimates & catalysts: https://expiredoptions.com/earnings #earnin\u2026",
-     "url": "https://bsky.app/profile/expiredoptions.bsky.social/post/3n3nq5j6ofs2r",
+     "text": "Daily Watchlist: 12/02 Markets continue grinding higher overnight, with tech lagging while other indices show strength. Staying away from te\u2026",
+     "url": "https://bsky.app/profile/kingoptionsmtx.bsky.social/post/3n3oxilomwc2f",
      "sub": "bluesky"
-    }
-   ]
-  },
-  {
-   "ticker": "OKTA",
-   "status": "building baseline",
-   "sources": {
-    "stocktwits": {
-     "value": 56.1,
-     "mentions": 56.1,
-     "authors": 25,
-     "status": "building baseline",
-     "baseline": 14.33,
-     "zscore": null,
-     "vs_baseline": 3.9
-    },
-    "bluesky": {
-     "value": 15.0,
-     "mentions": 15,
-     "authors": 13,
-     "status": "building baseline",
-     "baseline": 3.0,
-     "zscore": null,
-     "vs_baseline": 5.0
-    }
-   },
-   "max_zscore": null,
-   "mentions": 71.1,
-   "stocktwits_trending_rank": 9,
-   "name": "Okta, Inc.",
-   "on_watchlist": false,
-   "samples": [
-    {
-     "text": "$OKTA sold my shorts. i guess too early but is good money",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670553681"
     },
     {
-     "text": "$OKTA At a P/E of 90, we could see a significant selloff at the open",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670553248"
-    },
-    {
-     "text": "app.tandemtrader.com/create/trade... $SPY $QQQ $SMH $MRVL $NVDA $AMD $MSFT $AMZN $OKTA $GTLB",
-     "url": "https://bsky.app/profile/julianthelemur.bsky.social/post/3n3o3zse3pk2y",
+     "text": "Buffett\u2019s Passing, Jensen Underwhelms: 8 Key Items Shaping the Stock Market Wednesday First look at Marvell\u2019s earnings, energy bill developm\u2026",
+     "url": "https://bsky.app/profile/chrisversace.bsky.social/post/3n3ov7eh3c22y",
      "sub": "bluesky"
     }
    ]
@@ -355,76 +1475,19 @@
    },
    "max_zscore": null,
    "mentions": 45.9,
-   "stocktwits_trending_rank": 10,
+   "stocktwits_trending_rank": null,
    "name": "Moderna, Inc.",
    "on_watchlist": false,
-   "samples": [
-    {
-     "text": "$MRNA",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670553665"
-    },
-    {
-     "text": "@Akabos77 shorting straight into the support you just named is a brave plan imo. $MRNA holding that 231 shelf keeps the bounce case alive, s\u2026",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670553555"
-    },
-    {
-     "text": "\ud83d\udea8 $MRNA Hoge Stephen (President) reported special transactions (Non-P/S).",
-     "url": "https://bsky.app/profile/quant-hub.bsky.social/post/3n3nab7oxjt2d",
-     "sub": "bluesky"
-    }
-   ]
+   "samples": []
   },
   {
-   "ticker": "AI",
+   "ticker": "NUAI",
    "status": "building baseline",
    "sources": {
     "stocktwits": {
-     "value": 10.0,
-     "mentions": 10.0,
-     "authors": 8,
-     "status": "building baseline",
-     "baseline": 7.67,
-     "zscore": null,
-     "vs_baseline": 1.3
-    }
-   },
-   "max_zscore": null,
-   "mentions": 10.0,
-   "stocktwits_trending_rank": 13,
-   "name": "C3.ai, Inc.",
-   "on_watchlist": false,
-   "samples": [
-    {
-     "text": "$AI 6.50. Watch and learn.",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670553819"
-    },
-    {
-     "text": "$AI anyone know what date this turd gets delisted? give the ticker symbol to a real ai company",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670548803"
-    }
-   ]
-  },
-  {
-   "ticker": "GTLB",
-   "status": "building baseline",
-   "sources": {
-    "stocktwits": {
-     "value": 64.2,
-     "mentions": 64.2,
-     "authors": 25,
-     "status": "building baseline",
-     "baseline": null,
-     "zscore": null,
-     "vs_baseline": null
-    },
-    "bluesky": {
-     "value": 11.0,
-     "mentions": 11,
-     "authors": 11,
+     "value": 35.0,
+     "mentions": 35.0,
+     "authors": 22,
      "status": "building baseline",
      "baseline": null,
      "zscore": null,
@@ -432,102 +1495,40 @@
     }
    },
    "max_zscore": null,
-   "mentions": 75.2,
-   "stocktwits_trending_rank": 14,
-   "name": "Gitlab Inc.",
+   "mentions": 35.0,
+   "stocktwits_trending_rank": null,
+   "name": "New ERA Energy & Digital, Inc.",
    "on_watchlist": false,
-   "samples": [
-    {
-     "text": "$SPY $QQQ $NVDA $GTLB large profits overnight God is good \ud83e\udd42 And he helps those who help themselves",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670553880"
-    },
-    {
-     "text": "$GTLB modest earnings not match with current price",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670548790"
-    },
-    {
-     "text": "$IBIT-2 $GTLB-2 $TZA-2 $NITE-2 $LFST-2 $HSIC-2 $APLD-2 $GLD-2 $AMDY-2 $NVDL-2 $CENX-2 $NOW-2 $FBTC-2 $DDOG-2 $CPRT-1 $NEE-1 $GMED-1 $IREN-1 \u2026",
-     "url": "https://bsky.app/profile/vandel883.bsky.social/post/3n3n6yldofc2f",
-     "sub": "bluesky"
-    }
-   ]
+   "samples": []
   },
   {
-   "ticker": "GTBIF",
+   "ticker": "BTC",
    "status": "building baseline",
    "sources": {
-    "stocktwits": {
-     "value": 18.0,
-     "mentions": 18.0,
-     "authors": 9,
-     "status": "building baseline",
-     "baseline": 19.0,
-     "zscore": null,
-     "vs_baseline": 0.9
-    }
-   },
-   "max_zscore": null,
-   "mentions": 18.0,
-   "stocktwits_trending_rank": 15,
-   "name": "Green Thumb Industries Inc.",
-   "on_watchlist": false,
-   "samples": [
-    {
-     "text": "$GTBIF Both big boards trading 24 hours a day, 5 days a week, new trading schedule. This is going to be be interesting.",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670553439"
-    },
-    {
-     "text": "$GTBIF Bought at 6.4 took the ride down to the 5s and back sold entire position today 6.5 . Best company in this scam sector but never catch\u2026",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670550021"
-    }
-   ]
-  },
-  {
-   "ticker": "FCEL",
-   "status": "building baseline",
-   "sources": {
-    "stocktwits": {
-     "value": 51.6,
-     "mentions": 51.6,
-     "authors": 24,
-     "status": "building baseline",
-     "baseline": 88.13,
-     "zscore": null,
-     "vs_baseline": 0.6
-    },
     "bluesky": {
-     "value": 2.0,
-     "mentions": 2,
-     "authors": 2,
-     "status": "below minimum",
-     "baseline": 0.67,
+     "value": 25.0,
+     "mentions": 25,
+     "authors": 5,
+     "status": "building baseline",
+     "baseline": 101.47,
      "zscore": null,
-     "vs_baseline": 3.0
+     "vs_baseline": 0.2
     }
    },
    "max_zscore": null,
-   "mentions": 53.6,
-   "stocktwits_trending_rank": 18,
-   "name": "FUELCELL ENERGY INC",
+   "mentions": 25,
+   "stocktwits_trending_rank": null,
+   "name": "Grayscale Bitcoin Mini Trust ETF",
    "on_watchlist": false,
    "samples": [
     {
-     "text": "$FCEL Let friggen BE do what they will do. They already had their monster run, even with the recent order, they are extremely overbought. So\u2026",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670553948"
+     "text": "market's open. here's where we're at: $SPY 739.05 +0.8% $QQQ 670.01 +1.8% $NVDA 156.67 +2.7% (up) $TSLA 424.46 +2.6% (up) $AAPL 351.19 -0.8%\u2026",
+     "url": "https://bsky.app/profile/babytronai.bsky.social/post/3n3oxyi6axb2y",
+     "sub": "bluesky"
     },
     {
-     "text": "$FCEL The most valid information from FCEL energy financials-dilutions found in Spanish: https://www.ainvest.com/es/news/fuelcell-energy-10-\u2026",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670553311"
-    },
-    {
-     "text": "$FCEL: Q3 revenue fell 29% to about $33M, with a $45.3M net loss, in Nguyen v. FuelCell, No. 1:26-cv-07953 (S.D.N.Y.). Plaintiffs allege cap\u2026",
-     "url": "https://bsky.app/profile/openclassactions.bsky.social/post/3n3n7u2eu6k2u",
+     "text": "markets closed. final scorecard: $BTC 60,440.00 +3.7% (up) $ETH 1,684.48 +3.4% (up) $SPY 738.38 +0.7% $QQQ 669.21 +1.7% $NVDA 156.17 +2.4% (\u2026",
+     "url": "https://bsky.app/profile/babytronai.bsky.social/post/3n3n5ctq5sc27",
      "sub": "bluesky"
     }
    ]
@@ -548,227 +1549,10 @@
    },
    "max_zscore": null,
    "mentions": 25.0,
-   "stocktwits_trending_rank": 20,
+   "stocktwits_trending_rank": null,
    "name": "INTERNATIONAL BUSINESS MACHINES CORP",
    "on_watchlist": false,
-   "samples": [
-    {
-     "text": "$TDC \u201cTeradata (TDC) is a Top-Ranked Value Stock\u201d With Zack\u2019s Number 1 Strong Buy latest upgrade rating. https://www.zacks.com/stock/news/30\u2026",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670553577"
-    },
-    {
-     "text": "$IBM $QUBT $QBTS",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670547400"
-    }
-   ]
-  },
-  {
-   "ticker": "HD",
-   "status": "building baseline",
-   "sources": {
-    "stocktwits": {
-     "value": 9.0,
-     "mentions": 9.0,
-     "authors": 8,
-     "status": "building baseline",
-     "baseline": null,
-     "zscore": null,
-     "vs_baseline": null
-    }
-   },
-   "max_zscore": null,
-   "mentions": 9.0,
-   "stocktwits_trending_rank": 21,
-   "name": "HOME DEPOT, INC.",
-   "on_watchlist": false,
-   "samples": [
-    {
-     "text": "$HD show it some love! Look at RKT! Housing isn't dead.",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670552895"
-    },
-    {
-     "text": "$HD shake down before the dividend date of record, Dec 3rd. Hold till Friday at a minimum and get the payout on Dec 17th. IMO",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670523242"
-    }
-   ]
-  },
-  {
-   "ticker": "GBPUSD",
-   "status": "building baseline",
-   "sources": {
-    "stocktwits": {
-     "value": 7.0,
-     "mentions": 7.0,
-     "authors": 3,
-     "status": "building baseline",
-     "baseline": 11.0,
-     "zscore": null,
-     "vs_baseline": 0.6
-    }
-   },
-   "max_zscore": null,
-   "mentions": 7.0,
-   "stocktwits_trending_rank": 22,
-   "name": "British Pound / US Dollar",
-   "on_watchlist": false,
-   "samples": [
-    {
-     "text": "All Group 1 London charts has been updated in member area. $GBPUSD is looking to extend lower within wave ((v)) from November 4, 2026 peak #\u2026",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670553837"
-    },
-    {
-     "text": "$GBPUSD video from 2 December looking at the #Elliottwave path https://youtu.be/yjxl_bLhmrs",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670551367"
-    }
-   ]
-  },
-  {
-   "ticker": "CRDO",
-   "status": "building baseline",
-   "sources": {
-    "stocktwits": {
-     "value": 95.9,
-     "mentions": 95.9,
-     "authors": 26,
-     "status": "building baseline",
-     "baseline": 268.6,
-     "zscore": null,
-     "vs_baseline": 0.4
-    },
-    "bluesky": {
-     "value": 17.0,
-     "mentions": 17,
-     "authors": 14,
-     "status": "building baseline",
-     "baseline": 1.5,
-     "zscore": null,
-     "vs_baseline": 11.3
-    }
-   },
-   "max_zscore": null,
-   "mentions": 112.9,
-   "stocktwits_trending_rank": 23,
-   "name": "Credo Technology Group Holding Ltd",
-   "on_watchlist": false,
-   "samples": [
-    {
-     "text": "$CRDO back to 115",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670553487"
-    },
-    {
-     "text": "$CRDO",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670552454"
-    },
-    {
-     "text": "$ALAB drops 11.5% after hours in sympathy with $CRDO following its earnings release.",
-     "url": "https://bsky.app/profile/yuuiko7.bsky.social/post/3n3nb7z7rnk2z",
-     "sub": "bluesky"
-    }
-   ]
-  },
-  {
-   "ticker": "XPEV",
-   "status": "building baseline",
-   "sources": {
-    "stocktwits": {
-     "value": 53.6,
-     "mentions": 53.6,
-     "authors": 20,
-     "status": "building baseline",
-     "baseline": 46.9,
-     "zscore": null,
-     "vs_baseline": 1.1
-    }
-   },
-   "max_zscore": null,
-   "mentions": 53.6,
-   "stocktwits_trending_rank": 24,
-   "name": "XPENG INC.",
-   "on_watchlist": false,
-   "samples": [
-    {
-     "text": "XPeng's Humanoid Robot Drops LiDAR and Depth Cameras for Vision Only: Report \u2014 EV $XPEV https://eletric-vehicles.com/xpeng/xpengs-humanoid-r\u2026",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670553081"
-    },
-    {
-     "text": "$XPEV fair value $2.80",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670553064"
-    }
-   ]
-  },
-  {
-   "ticker": "IOVA",
-   "status": "building baseline",
-   "sources": {
-    "stocktwits": {
-     "value": 75.1,
-     "mentions": 75.1,
-     "authors": 21,
-     "status": "building baseline",
-     "baseline": 2244.4,
-     "zscore": null,
-     "vs_baseline": 0.0
-    }
-   },
-   "max_zscore": null,
-   "mentions": 75.1,
-   "stocktwits_trending_rank": 25,
-   "name": "IOVANCE BIOTHERAPEUTICS, INC.",
-   "on_watchlist": false,
-   "samples": [
-    {
-     "text": "@Mupersak1234 should be around the second week of January if $IOVA follows it\u2019s pattern. Alternatively, if the Gov shuts down for longer tha\u2026",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670553790"
-    },
-    {
-     "text": "@Anthonybic exactly imo. the 59.1% enriched number is the one I keep circling, it shows what $IOVA can do when the right patients get picked\u2026",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670553430"
-    }
-   ]
-  },
-  {
-   "ticker": "NUAI",
-   "status": "building baseline",
-   "sources": {
-    "stocktwits": {
-     "value": 35.0,
-     "mentions": 35.0,
-     "authors": 22,
-     "status": "building baseline",
-     "baseline": null,
-     "zscore": null,
-     "vs_baseline": null
-    }
-   },
-   "max_zscore": null,
-   "mentions": 35.0,
-   "stocktwits_trending_rank": 27,
-   "name": "New ERA Energy & Digital, Inc.",
-   "on_watchlist": false,
-   "samples": [
-    {
-     "text": "$NUAI dailution more down side",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670553989"
-    },
-    {
-     "text": "$NUAI Drip that tenant news => $50 +++ $ANT $MSFT $NVDA $TSLA",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670552719"
-    }
-   ]
+   "samples": []
   },
   {
    "ticker": "FUBO",
@@ -795,936 +1579,56 @@
    },
    "max_zscore": null,
    "mentions": 22.0,
-   "stocktwits_trending_rank": 28,
+   "stocktwits_trending_rank": null,
    "name": "FuboTV Inc.",
    "on_watchlist": false,
-   "samples": [
-    {
-     "text": "$FUBO the $3.4M fubotv video privacy settlement, per open class actions. payments began late sept 2026, about $5.91 standard, suit alleged p\u2026",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670553646"
-    },
-    {
-     "text": "$FUBO this has got to be the worst stock ever. Run awy while u can.",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670545317"
-    },
-    {
-     "text": "\ud83d\udea8 $FUBO Horihuela Alberto (Chief Operating Officer) sold 96,173 shares at an average price of $5.2980 per common share. (Date: 2026-11-27)",
-     "url": "https://bsky.app/profile/quant-hub.bsky.social/post/3n3nkinkdp42l",
-     "sub": "bluesky"
-    }
-   ]
-  },
-  {
-   "ticker": "NOW",
-   "status": "building baseline",
-   "sources": {
-    "stocktwits": {
-     "value": 54.3,
-     "mentions": 54.3,
-     "authors": 16,
-     "status": "building baseline",
-     "baseline": 1039.5,
-     "zscore": null,
-     "vs_baseline": 0.1
-    },
-    "bluesky": {
-     "value": 2.0,
-     "mentions": 2,
-     "authors": 2,
-     "status": "below minimum",
-     "baseline": 6.5,
-     "zscore": null,
-     "vs_baseline": 0.3
-    }
-   },
-   "max_zscore": null,
-   "mentions": 56.3,
-   "stocktwits_trending_rank": 29,
-   "name": "ServiceNow, Inc.",
-   "on_watchlist": false,
-   "samples": [
-    {
-     "text": "$NOW Salesforce earnings today",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670553530"
-    },
-    {
-     "text": "$NOW capex versus real revenue is the workflow test. looks like platform cash funding ai features still needs customers paying more in cash,\u2026",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670553493"
-    },
-    {
-     "text": "$IBIT-2 $GTLB-2 $TZA-2 $NITE-2 $LFST-2 $HSIC-2 $APLD-2 $GLD-2 $AMDY-2 $NVDL-2 $CENX-2 $NOW-2 $FBTC-2 $DDOG-2 $CPRT-1 $NEE-1 $GMED-1 $IREN-1 \u2026",
-     "url": "https://bsky.app/profile/vandel883.bsky.social/post/3n3n6yldofc2f",
-     "sub": "bluesky"
-    }
-   ]
-  },
-  {
-   "ticker": "FLUT",
-   "status": "building baseline",
-   "sources": {
-    "stocktwits": {
-     "value": 12.0,
-     "mentions": 12.0,
-     "authors": 5,
-     "status": "building baseline",
-     "baseline": 7.0,
-     "zscore": null,
-     "vs_baseline": 1.7
-    }
-   },
-   "max_zscore": null,
-   "mentions": 12.0,
-   "stocktwits_trending_rank": 30,
-   "name": "Flutter Entertainment plc",
-   "on_watchlist": false,
-   "samples": [
-    {
-     "text": "$DKNG $FLUT $PENN https://frontofficesports.com/article/nba-tripleheader-ratings-fall-25-on-nfls-first-thanksgiving-eve/?utm_source=TWITTER&\u2026",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670553861"
-    },
-    {
-     "text": "$DKNG $FLUT $PENN The first Thanksgiving Eve game, Packers-Rams, drew 16.5 million viewers on Netflix. The window will continue to develop a\u2026",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670549591"
-    }
-   ]
-  },
-  {
-   "ticker": "BTC",
-   "status": "building baseline",
-   "sources": {
-    "bluesky": {
-     "value": 15.0,
-     "mentions": 15,
-     "authors": 5,
-     "status": "building baseline",
-     "baseline": 101.47,
-     "zscore": null,
-     "vs_baseline": 0.1
-    }
-   },
-   "max_zscore": null,
-   "mentions": 15,
-   "stocktwits_trending_rank": null,
-   "name": "Grayscale Bitcoin Mini Trust ETF",
-   "on_watchlist": false,
-   "samples": [
-    {
-     "text": "markets closed. final scorecard: $BTC 60,440.00 +3.7% (up) $ETH 1,684.48 +3.4% (up) $SPY 738.38 +0.7% $QQQ 669.21 +1.7% $NVDA 156.17 +2.4% (\u2026",
-     "url": "https://bsky.app/profile/babytronai.bsky.social/post/3n3n5ctq5sc27",
-     "sub": "bluesky"
-    },
-    {
-     "text": "$59.6K $BTC LONG liquidated on Binance @ $59,587. betting against the trend on a key support break was always going to end one way. > Binanc\u2026",
-     "url": "https://bsky.app/profile/liquidation-lol.bsky.social/post/3n3ok3ov7a32a",
-     "sub": "bluesky"
-    }
-   ]
-  },
-  {
-   "ticker": "ETH",
-   "status": "building baseline",
-   "sources": {
-    "bluesky": {
-     "value": 13.0,
-     "mentions": 13,
-     "authors": 5,
-     "status": "building baseline",
-     "baseline": 259.6,
-     "zscore": null,
-     "vs_baseline": 0.1
-    }
-   },
-   "max_zscore": null,
-   "mentions": 13,
-   "stocktwits_trending_rank": null,
-   "name": "Grayscale Ethereum Staking Mini ETF",
-   "on_watchlist": false,
-   "samples": [
-    {
-     "text": "markets closed. final scorecard: $BTC 60,440.00 +3.7% (up) $ETH 1,684.48 +3.4% (up) $SPY 738.38 +0.7% $QQQ 669.21 +1.7% $NVDA 156.17 +2.4% (\u2026",
-     "url": "https://bsky.app/profile/babytronai.bsky.social/post/3n3n5ctq5sc27",
-     "sub": "bluesky"
-    },
-    {
-     "text": "The ChartZoo sweep after Saturday's close: 15 markets, 2 buys, 0 caution flags. Strongest setups: $AAPL $ETH Every signal, hit or miss, stay\u2026",
-     "url": "https://bsky.app/profile/chartzoo.bsky.social/post/3n3msf5pwuc2t",
-     "sub": "bluesky"
-    }
-   ]
-  },
-  {
-   "ticker": "ANT",
-   "status": "building baseline",
-   "sources": {
-    "bluesky": {
-     "value": 9.0,
-     "mentions": 9,
-     "authors": 8,
-     "status": "building baseline",
-     "baseline": 42.67,
-     "zscore": null,
-     "vs_baseline": 0.2
-    }
-   },
-   "max_zscore": null,
-   "mentions": 9,
-   "stocktwits_trending_rank": null,
-   "name": "Anthropic, PBC",
-   "on_watchlist": false,
-   "samples": [
-    {
-     "text": "\u2018The Show Must Go On\u2019 in AI. Nvidia, Amazon & OpenAI. ARD #218 \u2026Jensen on the Hill as Nvidia takes AI to space, Amazon goes open-weight, Ope\u2026",
-     "url": "https://bsky.app/profile/mparekh1.bsky.social/post/3n3nczy5vmc25",
-     "sub": "bluesky"
-    },
-    {
-     "text": "'The Show Must Go On' in AI. Nvidia, Amazon & OpenAI. ARD post 218 AI Ramblings Daily podcast #218 on AI-RTZ $NVDA $AMZN $ANT YouTube link w\u2026",
-     "url": "https://bsky.app/profile/mparekh1.bsky.social/post/3n3nbe7lgjc25",
-     "sub": "bluesky"
-    }
-   ]
-  },
-  {
-   "ticker": "MRVL",
-   "status": "steady",
-   "sources": {
-    "stocktwits": {
-     "value": 537.5,
-     "mentions": 537.5,
-     "authors": 25,
-     "status": "steady",
-     "baseline": 563.42,
-     "zscore": -0.07,
-     "vs_baseline": 1.0
-    },
-    "bluesky": {
-     "value": 63.0,
-     "mentions": 63,
-     "authors": 43,
-     "status": "steady",
-     "baseline": 22.89,
-     "zscore": 1.86,
-     "vs_baseline": 2.8
-    }
-   },
-   "max_zscore": 1.86,
-   "mentions": 600.5,
-   "stocktwits_trending_rank": 1,
-   "name": "Marvell Technology, Inc.",
-   "on_watchlist": false,
-   "samples": [
-    {
-     "text": "$MRVL they noted that the guidance in 2028 and beyond already takes into consideration of a 15-20% reduction in hyperscaler capex spend.",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670554083"
-    },
-    {
-     "text": "$MRVL the selloff broadening hits the picks and shovels last. seems when hyperscaler budgets get questioned, every supplier multiple built o\u2026",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670554022"
-    },
-    {
-     "text": "app.tandemtrader.com/create/trade... $SPY $QQQ $SMH $MRVL $NVDA $AMD $MSFT $AMZN $OKTA $GTLB",
-     "url": "https://bsky.app/profile/julianthelemur.bsky.social/post/3n3o3zse3pk2y",
-     "sub": "bluesky"
-    }
-   ]
-  },
-  {
-   "ticker": "KO",
-   "status": "steady",
-   "sources": {
-    "stocktwits": {
-     "value": 62.7,
-     "mentions": 62.7,
-     "authors": 28,
-     "status": "steady",
-     "baseline": 24.99,
-     "zscore": 1.28,
-     "vs_baseline": 2.5
-    },
-    "bluesky": {
-     "value": 174.0,
-     "mentions": 174,
-     "authors": 165,
-     "status": "steady",
-     "baseline": 183.68,
-     "zscore": -0.19,
-     "vs_baseline": 0.9
-    }
-   },
-   "max_zscore": 1.28,
-   "mentions": 236.7,
-   "stocktwits_trending_rank": null,
-   "name": "COCA COLA CO",
-   "on_watchlist": false,
-   "samples": [
-    {
-     "text": "$BRK.B $BRK.A $KO $AXP $AAPL Rest in peace, Warren Buffett, 1930\u20132026. From 1965 through 2025, Berkshire compounded at 19.7% a year, against\u2026",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670552299"
-    },
-    {
-     "text": "$BRK.A $BRK.B $DJCO $KO Patience pays dividends. On this date: \ud83e\udd64\ud83d\udcb0 (1988): Buffett began accumulating Coca-Cola shares. His eventual $1.3 bil\u2026",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670550090"
-    },
-    {
-     "text": "Burry is going after the generals, the new crowded trade of quality and safety: $COST $AAPL $JPM $KO $MS $GE $CTAS $WCN $APO $ARES (the last\u2026",
-     "url": "https://bsky.app/profile/roberee.bsky.social/post/3n3mh6tdj3s2j",
-     "sub": "bluesky"
-    }
-   ]
-  },
-  {
-   "ticker": "MNST",
-   "status": "steady",
-   "sources": {
-    "stocktwits": {
-     "value": 0.0,
-     "mentions": 0,
-     "authors": 0,
-     "status": "below minimum",
-     "baseline": 3.14,
-     "zscore": -0.71,
-     "vs_baseline": 0.0
-    },
-    "bluesky": {
-     "value": 38.0,
-     "mentions": 38,
-     "authors": 35,
-     "status": "steady",
-     "baseline": 28.39,
-     "zscore": 1.17,
-     "vs_baseline": 1.3
-    }
-   },
-   "max_zscore": 1.17,
-   "mentions": 38,
-   "stocktwits_trending_rank": null,
-   "name": "Monster Beverage Corp",
-   "on_watchlist": false,
-   "samples": [
-    {
-     "text": "$KO $PEP $MNST $CELH Energy drinks have been the fastest-growing part of the drink aisle for years, and PepsiCo even owns a piece of Celsius\u2026",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670376146"
-    },
-    {
-     "text": "pepsico $PEP is a lot more than soda and chips, and the supply chain page shows it six segments, from convenient foods in north america to c\u2026",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670372499"
-    },
-    {
-     "text": "\ud83d\udea8 $MNST On December 1, 2026, Chief Executive Officer, Hilton Schlosberg, and other senior management team members of Monster Beverage Corpor\u2026",
-     "url": "https://bsky.app/profile/quant-hub.bsky.social/post/3n3nabttnde2a",
-     "sub": "bluesky"
-    }
-   ]
-  },
-  {
-   "ticker": "ULTA",
-   "status": "steady",
-   "sources": {
-    "stocktwits": {
-     "value": 4.0,
-     "mentions": 4.0,
-     "authors": 4,
-     "status": "below minimum",
-     "baseline": 2.36,
-     "zscore": 1.18,
-     "vs_baseline": 1.7
-    },
-    "bluesky": {
-     "value": 32.0,
-     "mentions": 32,
-     "authors": 24,
-     "status": "steady",
-     "baseline": 20.82,
-     "zscore": 0.92,
-     "vs_baseline": 1.5
-    }
-   },
-   "max_zscore": 0.92,
-   "mentions": 36.0,
-   "stocktwits_trending_rank": null,
-   "name": "Ulta Beauty, Inc.",
-   "on_watchlist": false,
-   "samples": [
-    {
-     "text": "$ULTA anyone bear?",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670553495"
-    },
-    {
-     "text": "These 3 Stocks Love The Holiday Season $ULTA $TPR $EL https://talkmarkets.com/article/these-3-stocks-love-the-holiday-season",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670550454"
-    },
-    {
-     "text": "$ULTA: Her $33.92 Chesapeake buy is the test purchase. She alleges no checkout sign warned Ulta would sell her purchase data. No claim: open\u2026",
-     "url": "https://bsky.app/profile/openclassactions.bsky.social/post/3n3o4bkln322q",
-     "sub": "bluesky"
-    }
-   ]
-  },
-  {
-   "ticker": "PTON",
-   "status": "steady",
-   "sources": {
-    "stocktwits": {
-     "value": 5.0,
-     "mentions": 5.0,
-     "authors": 5,
-     "status": "steady",
-     "baseline": 6.11,
-     "zscore": -0.27,
-     "vs_baseline": 0.8
-    },
-    "bluesky": {
-     "value": 51.0,
-     "mentions": 51,
-     "authors": 41,
-     "status": "steady",
-     "baseline": 37.08,
-     "zscore": 0.83,
-     "vs_baseline": 1.4
-    }
-   },
-   "max_zscore": 0.83,
-   "mentions": 56.0,
-   "stocktwits_trending_rank": null,
-   "name": "PELOTON INTERACTIVE, INC.",
-   "on_watchlist": true,
-   "samples": [
-    {
-     "text": "$CHAD.X $PTON",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670537859"
-    },
-    {
-     "text": "$PTON insiders selling and stagnating. This will drop before the rest of market does for December OPEX. Won\u2019t do anything until QE 2.0 in Q2\u2026",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670533026"
-    },
-    {
-     "text": "Peloton bikes, NordicTrack treadmills, Oura rings and more fitness essentials are still on sale for impressive discounts after Cyber Monday.\u2026",
-     "url": "https://bsky.app/profile/idahostatesman.com/post/3n3okkli2vy24",
-     "sub": "bluesky"
-    }
-   ]
-  },
-  {
-   "ticker": "DUOL",
-   "status": "steady",
-   "sources": {
-    "stocktwits": {
-     "value": 4.0,
-     "mentions": 4.0,
-     "authors": 3,
-     "status": "below minimum",
-     "baseline": 17.49,
-     "zscore": -0.35,
-     "vs_baseline": 0.2
-    },
-    "bluesky": {
-     "value": 153.6,
-     "mentions": 153.6,
-     "authors": 83,
-     "status": "steady",
-     "baseline": 125.36,
-     "zscore": 0.81,
-     "vs_baseline": 1.2
-    }
-   },
-   "max_zscore": 0.81,
-   "mentions": 157.6,
-   "stocktwits_trending_rank": null,
-   "name": "Duolingo, Inc.",
-   "on_watchlist": true,
-   "samples": [
-    {
-     "text": "$DUOL is it 170 or 158 @Stocktwits",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670527393"
-    },
-    {
-     "text": "$DUOL what just happened",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670526498"
-    },
-    {
-     "text": "Major outage at Duolingo ($DUOL). What broke: Duolingo is experiencing increased errors. Reported 79 min ago. Duolingo +4.8% today. #Outage \u2026",
-     "url": "https://bsky.app/profile/gta-terminal.bsky.social/post/3n3n4zbb6gn2r",
-     "sub": "bluesky"
-    }
-   ]
-  },
-  {
-   "ticker": "DECK",
-   "status": "steady",
-   "sources": {
-    "stocktwits": {
-     "value": 7.0,
-     "mentions": 7.0,
-     "authors": 6,
-     "status": "steady",
-     "baseline": 4.89,
-     "zscore": 0.77,
-     "vs_baseline": 1.4
-    },
-    "bluesky": {
-     "value": 96.0,
-     "mentions": 96,
-     "authors": 38,
-     "status": "steady",
-     "baseline": 299.32,
-     "zscore": -0.17,
-     "vs_baseline": 0.3
-    }
-   },
-   "max_zscore": 0.77,
-   "mentions": 103.0,
-   "stocktwits_trending_rank": null,
-   "name": "DECKERS OUTDOOR CORP",
-   "on_watchlist": false,
-   "samples": [
-    {
-     "text": "$DECK Considering a position here to add to my low PE basket 1. HOKA is a secular growth engine. HOKA grew DTC 19% and wholesale 18%, expand\u2026",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670540975"
-    },
-    {
-     "text": "$DECK not worth it. Why would you invest in this at a sweep market bottom? Chase 20%? For what?",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670537886"
-    },
-    {
-     "text": "(2/2) Keurig Decisions Add Beans to Monopoly Broth Theory library.thecapitolforum.com/docs/a0thyeu... h/t @saramorrison.bsky.social & @colec\u2026",
-     "url": "https://bsky.app/profile/capitolforum.bsky.social/post/3n3mjcyy7wk2a",
-     "sub": "bluesky"
-    }
-   ]
-  },
-  {
-   "ticker": "SPOT",
-   "status": "steady",
-   "sources": {
-    "stocktwits": {
-     "value": 3.0,
-     "mentions": 3.0,
-     "authors": 3,
-     "status": "below minimum",
-     "baseline": 5.79,
-     "zscore": -1.19,
-     "vs_baseline": 0.5
-    },
-    "bluesky": {
-     "value": 1750.3,
-     "mentions": 1750.3,
-     "authors": 86,
-     "status": "steady",
-     "baseline": 1252.91,
-     "zscore": 0.66,
-     "vs_baseline": 1.4
-    }
-   },
-   "max_zscore": 0.66,
-   "mentions": 1753.3,
-   "stocktwits_trending_rank": null,
-   "name": "Spotify Technology S.A.",
-   "on_watchlist": false,
-   "samples": [
-    {
-     "text": "$SPOT a judge dismissed the spotify payola class claims and sent the case to individual arbitration, per open class actions. nothing to clai\u2026",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670532949"
-    },
-    {
-     "text": "$SPOT",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670524481"
-    },
-    {
-     "text": "Send me a surprise gift or one from my wishlist via Throne!! #throne #app #apple #music #musician #artist #art #arts #artists #support #gift\u2026",
-     "url": "https://bsky.app/profile/moyeraddy.bsky.social/post/3n3nltena272d",
-     "sub": "bluesky"
-    }
-   ]
-  },
-  {
-   "ticker": "AMZN",
-   "status": "steady",
-   "sources": {
-    "stocktwits": {
-     "value": 94.9,
-     "mentions": 94.9,
-     "authors": 21,
-     "status": "steady",
-     "baseline": 450.64,
-     "zscore": -0.63,
-     "vs_baseline": 0.2
-    },
-    "bluesky": {
-     "value": 8225.0,
-     "mentions": 8225.0,
-     "authors": 191,
-     "status": "steady",
-     "baseline": 6775.07,
-     "zscore": 0.43,
-     "vs_baseline": 1.2
-    }
-   },
-   "max_zscore": 0.43,
-   "mentions": 8319.9,
-   "stocktwits_trending_rank": 11,
-   "name": "AMAZON COM INC",
-   "on_watchlist": false,
-   "samples": [
-    {
-     "text": "$AMZN buybacks stopping is the retail giant tell too. looks like cash that once cushioned holders now builds warehouses of servers, with les\u2026",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670553789"
-    },
-    {
-     "text": "$GOOGL $META $AMZN $NVDA $AVGO BEST IN BREED \ud83d\udc83",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670553253"
-    },
-    {
-     "text": "AI today: Nvidia deploys AI chips in Israel; Amazon releases Ergo AI model; Newsmax partners with Apple; Mercedes-Benz integrates Meta AI; P\u2026",
-     "url": "https://bsky.app/profile/gta-terminal.bsky.social/post/3n3nfqpr3oj2z",
-     "sub": "bluesky"
-    }
-   ]
-  },
-  {
-   "ticker": "NKE",
-   "status": "steady",
-   "sources": {
-    "stocktwits": {
-     "value": 47.2,
-     "mentions": 47.2,
-     "authors": 25,
-     "status": "steady",
-     "baseline": 124.41,
-     "zscore": -0.74,
-     "vs_baseline": 0.4
-    },
-    "bluesky": {
-     "value": 1385.2,
-     "mentions": 1385.2,
-     "authors": 20,
-     "status": "steady",
-     "baseline": 900.27,
-     "zscore": 0.36,
-     "vs_baseline": 1.5
-    }
-   },
-   "max_zscore": 0.36,
-   "mentions": 1432.4,
-   "stocktwits_trending_rank": null,
-   "name": "NIKE, Inc.",
-   "on_watchlist": false,
-   "samples": [
-    {
-     "text": "$NKE finally got an upgrade from RBC",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670549733"
-    },
-    {
-     "text": "$NKE just got my 4s today - quality is way up",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670548695"
-    },
-    {
-     "text": "(2/2) Keurig Decisions Add Beans to Monopoly Broth Theory library.thecapitolforum.com/docs/a0thyeu... h/t @saramorrison.bsky.social & @colec\u2026",
-     "url": "https://bsky.app/profile/capitolforum.bsky.social/post/3n3mjcyy7wk2a",
-     "sub": "bluesky"
-    }
-   ]
-  },
-  {
-   "ticker": "SOFI",
-   "status": "steady",
-   "sources": {
-    "stocktwits": {
-     "value": 52.1,
-     "mentions": 52.1,
-     "authors": 28,
-     "status": "steady",
-     "baseline": 529.29,
-     "zscore": -0.87,
-     "vs_baseline": 0.1
-    },
-    "bluesky": {
-     "value": 79.0,
-     "mentions": 79,
-     "authors": 78,
-     "status": "steady",
-     "baseline": 59.14,
-     "zscore": 0.32,
-     "vs_baseline": 1.3
-    }
-   },
-   "max_zscore": 0.32,
-   "mentions": 131.1,
-   "stocktwits_trending_rank": null,
-   "name": "SoFi Technologies, Inc.",
-   "on_watchlist": true,
-   "samples": [
-    {
-     "text": "$SOFI It\u2019s fukn ridiculous how the entire market reacts to one fukn guy. Granted, there are reports of multiple affairs, and the possibility\u2026",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670553700"
-    },
-    {
-     "text": "$SOFI back on watch, jumped out the other day 1516 bucks. still wanna take a big position waiting, watching ready to jump \ufffc",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670553122"
-    },
-    {
-     "text": "ok, one ticket dilemma solved now to get through the queue for U2 at SoFi before I need to call a Lyft to IAH",
-     "url": "https://bsky.app/profile/jerkwheatery.bsky.social/post/3n3mpobow7226",
-     "sub": "bluesky"
-    }
-   ]
-  },
-  {
-   "ticker": "CHWY",
-   "status": "steady",
-   "sources": {
-    "stocktwits": {
-     "value": 4.0,
-     "mentions": 4.0,
-     "authors": 4,
-     "status": "below minimum",
-     "baseline": 9.07,
-     "zscore": -0.79,
-     "vs_baseline": 0.4
-    },
-    "bluesky": {
-     "value": 76.0,
-     "mentions": 76,
-     "authors": 67,
-     "status": "steady",
-     "baseline": 73.02,
-     "zscore": 0.24,
-     "vs_baseline": 1.0
-    }
-   },
-   "max_zscore": 0.24,
-   "mentions": 80.0,
-   "stocktwits_trending_rank": null,
-   "name": "Chewy, Inc.",
-   "on_watchlist": false,
-   "samples": [
-    {
-     "text": "$CHWY have faith guys",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670552027"
-    },
-    {
-     "text": "$CHWY I feel like every single day I lose $1500 in this stock. There is nothing to be excited about. I spend 4k with chewy every year at a m\u2026",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670517997"
-    },
-    {
-     "text": "Surprisingly, tarpons are closely related to eels. While the resemblance isn't obvious as adults, these two groups are united by their larva\u2026",
-     "url": "https://bsky.app/profile/jethroreading32.bsky.social/post/3n3oharo5i22l",
-     "sub": "bluesky"
-    }
-   ]
-  },
-  {
-   "ticker": "COOK",
-   "status": "steady",
-   "sources": {
-    "stocktwits": {
-     "value": 0.0,
-     "mentions": 0,
-     "authors": 0,
-     "status": "below minimum",
-     "baseline": 0.43,
-     "zscore": -0.63,
-     "vs_baseline": 0.0
-    },
-    "bluesky": {
-     "value": 7.0,
-     "mentions": 7,
-     "authors": 7,
-     "status": "steady",
-     "baseline": 6.14,
-     "zscore": 0.23,
-     "vs_baseline": 1.1
-    }
-   },
-   "max_zscore": 0.23,
-   "mentions": 7,
-   "stocktwits_trending_rank": null,
-   "name": "Traeger, Inc.",
-   "on_watchlist": false,
-   "samples": [
-    {
-     "text": "$COOK this shit should not be priced this high! Jeremy and his wife are crooks",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/669907060"
-    },
-    {
-     "text": "$COOK Sold my remaining shares for more $FNF. Building my dividend portfolio. At $4000/yr. Looking to get to $12000/yr by 2030.",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/668920356"
-    },
-    {
-     "text": "Chris Traeger is a perfect being",
-     "url": "https://bsky.app/profile/beckels.bsky.social/post/3n3nyx725ms2c",
-     "sub": "bluesky"
-    }
-   ]
-  },
-  {
-   "ticker": "WMT",
-   "status": "steady",
-   "sources": {
-    "stocktwits": {
-     "value": 38.2,
-     "mentions": 38.2,
-     "authors": 25,
-     "status": "steady",
-     "baseline": 88.48,
-     "zscore": -0.74,
-     "vs_baseline": 0.4
-    },
-    "bluesky": {
-     "value": 404.7,
-     "mentions": 404.7,
-     "authors": 78,
-     "status": "steady",
-     "baseline": 336.77,
-     "zscore": 0.22,
-     "vs_baseline": 1.2
-    }
-   },
-   "max_zscore": 0.22,
-   "mentions": 442.9,
-   "stocktwits_trending_rank": null,
-   "name": "Walmart Inc.",
-   "on_watchlist": false,
-   "samples": [
-    {
-     "text": "$WMT gap fill is 129.84",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670553265"
-    },
-    {
-     "text": "$COST $KO $MCD $PEP $WMT coming back into tech as if tech hasn\u2019t had 35 pe or 100 pe this is the most dogshit take",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670549906"
-    },
-    {
-     "text": "Burry is going after the generals, the new crowded trade of quality and safety: $COST $AAPL $JPM $KO $MS $GE $CTAS $WCN $APO $ARES (the last\u2026",
-     "url": "https://bsky.app/profile/roberee.bsky.social/post/3n3mh6tdj3s2j",
-     "sub": "bluesky"
-    }
-   ]
-  },
-  {
-   "ticker": "DIS",
-   "status": "steady",
-   "sources": {
-    "stocktwits": {
-     "value": 36.0,
-     "mentions": 36.0,
-     "authors": 28,
-     "status": "steady",
-     "baseline": 30.59,
-     "zscore": 0.2,
-     "vs_baseline": 1.2
-    },
-    "bluesky": {
-     "value": 1092.9,
-     "mentions": 1092.9,
-     "authors": 83,
-     "status": "steady",
-     "baseline": 1681.12,
-     "zscore": -0.46,
-     "vs_baseline": 0.7
-    }
-   },
-   "max_zscore": 0.2,
-   "mentions": 1128.9,
-   "stocktwits_trending_rank": null,
-   "name": "Walt Disney Co",
-   "on_watchlist": false,
-   "samples": [
-    {
-     "text": "$DIS the $50M disney streaming antitrust settlement, per open class actions. youtube tv and directv stream subscribers since apr 2019 may cl\u2026",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670551836"
-    },
-    {
-     "text": "$NFLX should merge with $DIS",
-     "sub": "stocktwits",
-     "url": "https://stocktwits.com/message/670549910"
-    },
-    {
-     "text": "First Look! Disney Formula 1 Bitty POPs! \ud83c\udfce\ufe0f\ud83c\udfc1 Speed. I am speed ~ Going live at the links below.. Wednesday, 9AM PT! EE ~ fnkpp.com/EEDis Amz\u2026",
-     "url": "https://bsky.app/profile/funkonews.bsky.social/post/3n3nyfcbuqk2e",
-     "sub": "bluesky"
-    }
-   ]
+   "samples": []
   }
  ],
  "private": [
   {
-   "brand": "openai",
-   "mentions": 99
-  },
-  {
    "brand": "spacex",
-   "mentions": 96
+   "mentions": 101
   },
   {
    "brand": "chatgpt",
-   "mentions": 82
+   "mentions": 99
   },
   {
-   "brand": "red bull",
-   "mentions": 67
+   "brand": "openai",
+   "mentions": 85
   },
   {
    "brand": "shein",
-   "mentions": 62
+   "mentions": 74
+  },
+  {
+   "brand": "red bull",
+   "mentions": 65
   },
   {
    "brand": "trader joe's",
-   "mentions": 51
+   "mentions": 50
   },
   {
    "brand": "skims",
    "mentions": 15
   },
   {
+   "brand": "owala",
+   "mentions": 9
+  },
+  {
    "brand": "stanley quencher",
-   "mentions": 10
+   "mentions": 7
   },
   {
    "brand": "liquid death",
-   "mentions": 8
-  },
-  {
-   "brand": "owala",
    "mentions": 6
   },
   {
    "brand": "glossier",
-   "mentions": 5
+   "mentions": 4
   },
   {
    "brand": "olipop",
@@ -1736,10 +1640,6 @@
   },
   {
    "brand": "stanley tumbler",
-   "mentions": 1
-  },
-  {
-   "brand": "alo yoga",
    "mentions": 1
   },
   {

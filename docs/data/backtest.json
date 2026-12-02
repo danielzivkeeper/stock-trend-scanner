@@ -207,10 +207,14 @@
     "insider_buying",
     "short_squeeze_setup"
    ],
-   "status": "pending",
+   "status": "done",
    "entry_date": "2026-11-17",
    "entry": 120.90624237060547,
-   "note": "9 of 10 trading days elapsed"
+   "exit_date": "2026-12-02",
+   "exit": 121.15499877929688,
+   "return": 0.0021,
+   "spy_return": 0.0093,
+   "excess": -0.0073
   },
   {
    "ticker": "HSY",
@@ -224,7 +228,7 @@
    "status": "pending",
    "entry_date": "2026-11-27",
    "entry": 182.77000427246094,
-   "note": "2 of 10 trading days elapsed"
+   "note": "3 of 10 trading days elapsed"
   },
   {
    "ticker": "LYV",
@@ -238,19 +242,41 @@
    "status": "pending",
    "entry_date": "2026-11-30",
    "entry": 183.7899932861328,
-   "note": "1 of 10 trading days elapsed"
+   "note": "2 of 10 trading days elapsed"
+  },
+  {
+   "ticker": "LKNCY",
+   "signal_date": "2026-12-02",
+   "score": 5.02,
+   "fired": [
+    "earnings_drift",
+    "short_squeeze_setup"
+   ],
+   "status": "pending",
+   "note": "entry day not reached yet"
+  },
+  {
+   "ticker": "TGTX",
+   "signal_date": "2026-12-02",
+   "score": 5.16,
+   "fired": [
+    "earnings_drift",
+    "short_squeeze_setup"
+   ],
+   "status": "pending",
+   "note": "entry day not reached yet"
   }
  ],
  "summary": {
   "hold_days": 10,
   "min_score": 5.0,
-  "completed": 11,
-  "pending": 3,
-  "avg_return": -0.0042,
-  "median_return": -0.0172,
-  "win_rate": 0.4545,
-  "avg_excess_vs_spy": 0.0285,
-  "beat_spy_rate": 0.7273
+  "completed": 12,
+  "pending": 4,
+  "avg_return": -0.0037,
+  "median_return": -0.0076,
+  "win_rate": 0.5,
+  "avg_excess_vs_spy": 0.0255,
+  "beat_spy_rate": 0.6667
  },
- "generated_at": "2026-12-02T10:51:33+00:00"
+ "generated_at": "2026-12-02T17:06:19+00:00"
 }
