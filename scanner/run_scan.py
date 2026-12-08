@@ -258,6 +258,10 @@ def send_daily_summary(cfg: Dict[str, Any], tickers: List[Dict[str, Any]], out_d
     rising = [r["ticker"] for r in load_json(os.path.join(out_dir, "trending.json"), {}).get("rows", [])
               if r.get("status") == "rising"]
     day = market.new_york_today()
+    md = drops.get("market_date")
+    if md and md < day and (datetime.fromisoformat(day) - datetime.fromisoformat(md)).days == 1 \
+            and datetime.now(timezone.utc).hour < 9:
+        day = md  # sent after midnight New York time: still "today's" (the last trading day's) report
     n_days = int(opts.get("earnings_warning_days", 2))
     soon = []
     if opts.get("earnings_warning", True):

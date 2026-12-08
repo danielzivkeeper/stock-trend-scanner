@@ -81,6 +81,9 @@
   "daily_summary": {
     "_help": "End-of-day text (evening scan only): S&P 500 stocks that fell drop_threshold_pct or more today, alerts, top scores, trending names.",
     "enabled": true,
+    "send_at": "18:00",
+    "latest_send": "23:00",
+    "timezone": "America/Los_Angeles",
     "drop_threshold_pct": 10,
     "earnings_warning": true,
     "earnings_warning_days": 2

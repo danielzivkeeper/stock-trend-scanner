@@ -1,18 +1,21 @@
 # Runs the scanner on GitHub's servers (free) - your computer can be off.
-# Schedule is in UTC: 12:07 and 21:43 UTC = 8:07am / 5:43pm New York in summer,
-# 7:07am / 4:43pm in winter (before the open / after the close prices settle).
-# Odd minutes on purpose: GitHub delays runs scheduled at busy times like :00
-# and :30, sometimes by hours.
+# Times are UTC. GitHub starts free scheduled runs "best effort", sometimes
+# hours late, so:
+#   12:30 UTC (~5:30am Pacific): morning scan - score alerts only.
+#   21:30 UTC (~2:30pm Pacific): evening scan, then the "Daily report" step
+#   waits and sends the report at 6:00pm Pacific (config.json -> daily_summary
+#   -> send_at). If GitHub starts it too late (after 11pm Pacific) the report
+#   is skipped that day instead of arriving at an odd hour.
 name: Scan watchlist
 
 on:
   schedule:
-    - cron: "7 12 * * 1-5"
-    - cron: "43 21 * * 1-5"
+    - cron: "30 12 * * 1-5"
+    - cron: "30 21 * * 1-5"
   workflow_dispatch:      # adds a "Run workflow" button on the Actions tab
     inputs:
       daily_summary:
-        description: "Also send the end-of-day summary text"
+        description: "Also send the daily report right away (test)"
         type: boolean
         default: false
 
@@ -26,7 +29,7 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 360  # the evening job may wait a few hours to send at 6pm
     steps:
       - uses: actions/checkout@v4
 
@@ -62,8 +65,7 @@ jobs:
           SEC_CONTACT_EMAIL: ${{ secrets.SEC_CONTACT_EMAIL }}
           REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
           REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
-        # The 21:43 UTC (after-close) run also sends the daily summary.
-        run: python -m scanner.run_scan ${{ (github.event.schedule == '43 21 * * 1-5' || inputs.daily_summary) && '--daily-summary' || '' }}
+        run: python -m scanner.run_scan
 
       - name: Update track record (forward test of past alerts)
         continue-on-error: true
@@ -84,3 +86,15 @@ jobs:
             sleep 5
           done
           exit 1
+
+      - name: Daily report (waits until 6pm Pacific)
+        if: github.event.schedule == '30 21 * * 1-5' || inputs.daily_summary
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SMTP_EMAIL: ${{ secrets.SMTP_EMAIL }}
+          SMTP_APP_PASSWORD: ${{ secrets.SMTP_APP_PASSWORD }}
+          ALERT_EMAIL: ${{ secrets.ALERT_EMAIL }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python -m scanner.daily_report ${{ inputs.daily_summary && '--now' || '' }}
