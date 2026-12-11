@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T06:04:09+00:00",
+ "generated_at": "2026-12-11T11:06:30+00:00",
  "alert_threshold": 5.0,
  "watch_threshold": 3.5,
  "hold_days": 10,
@@ -1763,8 +1763,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "unavailable",
-     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
+     "status": "ok",
+     "detail": "No unusual attention (wikipedia z=+0.0; need z >= 2).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -2158,6 +2158,104 @@
    ]
   },
   {
+   "ticker": "PFG",
+   "keyword": "Principal Financial Group",
+   "source": "sp500",
+   "on_watchlist": false,
+   "sector": "Financials",
+   "last_close": 98.11,
+   "tier": null,
+   "score": 1.79,
+   "alert": false,
+   "summary": "1.8/10 - 2 of 6 signals fired (short_squeeze_setup, social_spike); below alert threshold (5).",
+   "math": "Math: 1.70 pts / 9.5 possible x 10 = 1.79. Alert threshold 5.",
+   "signals": [
+    {
+     "name": "earnings_drift",
+     "weight": 3.0,
+     "triggered": false,
+     "strength": 0.0,
+     "points": 0.0,
+     "score_contribution": 0.0,
+     "status": "ok",
+     "detail": "Last report 2026-10-26 (46d ago) is older than the 30-day drift window (surprise was -8.6%).",
+     "raw": {},
+     "evidence": "strong"
+    },
+    {
+     "name": "insider_buying",
+     "weight": 2.5,
+     "triggered": false,
+     "strength": 0.0,
+     "points": 0.0,
+     "score_contribution": 0.0,
+     "status": "ok",
+     "detail": "0 insiders bought $10,000+ in the last 14 days; need 2+ distinct buyers.",
+     "raw": {},
+     "evidence": "moderate"
+    },
+    {
+     "name": "short_squeeze_setup",
+     "weight": 2.0,
+     "triggered": true,
+     "strength": 0.472,
+     "points": 0.944,
+     "score_contribution": 0.99,
+     "status": "ok",
+     "detail": "4.8% of float sold short, 7.1 days to cover (FINRA data as of 2026-11-13). Squeeze fuel only - historically high short interest is bearish on average.",
+     "raw": {
+      "short_pct_float": 4.84,
+      "days_to_cover": 7.08,
+      "short_interest_as_of": "2026-11-13"
+     },
+     "evidence": "mixed"
+    },
+    {
+     "name": "congressional_trades",
+     "weight": 0,
+     "triggered": false,
+     "strength": 0.0,
+     "points": 0.0,
+     "score_contribution": 0.0,
+     "status": "unavailable",
+     "detail": "Congress-trade mirrors unreachable (house: HTTP 403; senate: HTTP 403). Source appears to be offline.",
+     "raw": {},
+     "evidence": "weak"
+    },
+    {
+     "name": "social_spike",
+     "weight": 1.0,
+     "triggered": true,
+     "strength": 0.7558,
+     "points": 0.7558,
+     "score_contribution": 0.8,
+     "status": "ok",
+     "detail": "Attention spike: wikipedia z=+3.0. Short-lived signal - often reverses within days.",
+     "raw": {
+      "zscores": {
+       "wikipedia": 3.02
+      },
+      "notes": {
+       "reddit": "REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)"
+      }
+     },
+     "evidence": "short-lived"
+    },
+    {
+     "name": "chart_patterns",
+     "weight": 1.0,
+     "triggered": false,
+     "strength": 0.0,
+     "points": 0.0,
+     "score_contribution": 0.0,
+     "status": "ok",
+     "detail": "No confirmed breakout pattern.",
+     "raw": {},
+     "evidence": "mixed"
+    }
+   ]
+  },
+  {
    "ticker": "PANW",
    "keyword": "Palo Alto Networks",
    "source": "sp500",
@@ -2231,8 +2329,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "unavailable",
-     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
+     "status": "ok",
+     "detail": "No unusual attention (wikipedia z=-0.1; need z >= 2).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -2991,6 +3089,104 @@
      "status": "ok",
      "detail": "No unusual attention (wikipedia z=+1.1; need z >= 2).",
      "raw": {},
+     "evidence": "short-lived"
+    },
+    {
+     "name": "chart_patterns",
+     "weight": 1.0,
+     "triggered": false,
+     "strength": 0.0,
+     "points": 0.0,
+     "score_contribution": 0.0,
+     "status": "ok",
+     "detail": "No confirmed breakout pattern.",
+     "raw": {},
+     "evidence": "mixed"
+    }
+   ]
+  },
+  {
+   "ticker": "PAYX",
+   "keyword": "Paychex",
+   "source": "sp500",
+   "on_watchlist": false,
+   "sector": "Industrials",
+   "last_close": 112.68,
+   "tier": null,
+   "score": 1.53,
+   "alert": false,
+   "summary": "1.5/10 - 2 of 6 signals fired (short_squeeze_setup, social_spike); below alert threshold (5).",
+   "math": "Math: 1.46 pts / 9.5 possible x 10 = 1.53. Alert threshold 5.",
+   "signals": [
+    {
+     "name": "earnings_drift",
+     "weight": 3.0,
+     "triggered": false,
+     "strength": 0.0,
+     "points": 0.0,
+     "score_contribution": 0.0,
+     "status": "ok",
+     "detail": "Last report 2026-09-23 (79d ago) is older than the 30-day drift window (surprise was +1.5%).",
+     "raw": {},
+     "evidence": "strong"
+    },
+    {
+     "name": "insider_buying",
+     "weight": 2.5,
+     "triggered": false,
+     "strength": 0.0,
+     "points": 0.0,
+     "score_contribution": 0.0,
+     "status": "ok",
+     "detail": "0 insiders bought $10,000+ in the last 14 days; need 2+ distinct buyers.",
+     "raw": {},
+     "evidence": "moderate"
+    },
+    {
+     "name": "short_squeeze_setup",
+     "weight": 2.0,
+     "triggered": true,
+     "strength": 0.46,
+     "points": 0.92,
+     "score_contribution": 0.97,
+     "status": "ok",
+     "detail": "6.3% of float sold short, 6.9 days to cover (FINRA data as of 2026-11-13). Squeeze fuel only - historically high short interest is bearish on average.",
+     "raw": {
+      "short_pct_float": 6.31,
+      "days_to_cover": 6.9,
+      "short_interest_as_of": "2026-11-13"
+     },
+     "evidence": "mixed"
+    },
+    {
+     "name": "congressional_trades",
+     "weight": 0,
+     "triggered": false,
+     "strength": 0.0,
+     "points": 0.0,
+     "score_contribution": 0.0,
+     "status": "unavailable",
+     "detail": "Congress-trade mirrors unreachable (house: HTTP 403; senate: HTTP 403). Source appears to be offline.",
+     "raw": {},
+     "evidence": "weak"
+    },
+    {
+     "name": "social_spike",
+     "weight": 1.0,
+     "triggered": true,
+     "strength": 0.5373,
+     "points": 0.5373,
+     "score_contribution": 0.57,
+     "status": "ok",
+     "detail": "Attention spike: wikipedia z=+2.1. Short-lived signal - often reverses within days.",
+     "raw": {
+      "zscores": {
+       "wikipedia": 2.15
+      },
+      "notes": {
+       "reddit": "REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)"
+      }
+     },
      "evidence": "short-lived"
     },
     {
@@ -3931,104 +4127,6 @@
      "status": "ok",
      "detail": "No unusual attention (wikipedia z=+0.1; need z >= 2).",
      "raw": {},
-     "evidence": "short-lived"
-    },
-    {
-     "name": "chart_patterns",
-     "weight": 1.0,
-     "triggered": false,
-     "strength": 0.0,
-     "points": 0.0,
-     "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "No confirmed breakout pattern.",
-     "raw": {},
-     "evidence": "mixed"
-    }
-   ]
-  },
-  {
-   "ticker": "GEN",
-   "keyword": "Gen Digital",
-   "source": "sp500",
-   "on_watchlist": false,
-   "sector": "Information Technology",
-   "last_close": 31.83,
-   "tier": null,
-   "score": 1.31,
-   "alert": false,
-   "summary": "1.3/10 - 2 of 6 signals fired (short_squeeze_setup, social_spike); below alert threshold (5).",
-   "math": "Math: 1.24 pts / 9.5 possible x 10 = 1.31. Alert threshold 5.",
-   "signals": [
-    {
-     "name": "earnings_drift",
-     "weight": 3.0,
-     "triggered": false,
-     "strength": 0.0,
-     "points": 0.0,
-     "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "Last report 2026-10-28 (44d ago) is older than the 30-day drift window (surprise was +2.8%).",
-     "raw": {},
-     "evidence": "strong"
-    },
-    {
-     "name": "insider_buying",
-     "weight": 2.5,
-     "triggered": false,
-     "strength": 0.0,
-     "points": 0.0,
-     "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "0 insiders bought $10,000+ in the last 14 days; need 2+ distinct buyers.",
-     "raw": {},
-     "evidence": "moderate"
-    },
-    {
-     "name": "short_squeeze_setup",
-     "weight": 2.0,
-     "triggered": true,
-     "strength": 0.3433,
-     "points": 0.6866,
-     "score_contribution": 0.72,
-     "status": "ok",
-     "detail": "6.7% of float sold short, 5.2 days to cover (FINRA data as of 2026-11-13). Squeeze fuel only - historically high short interest is bearish on average.",
-     "raw": {
-      "short_pct_float": 6.67,
-      "days_to_cover": 5.15,
-      "short_interest_as_of": "2026-11-13"
-     },
-     "evidence": "mixed"
-    },
-    {
-     "name": "congressional_trades",
-     "weight": 0,
-     "triggered": false,
-     "strength": 0.0,
-     "points": 0.0,
-     "score_contribution": 0.0,
-     "status": "unavailable",
-     "detail": "Congress-trade mirrors unreachable (house: HTTP 403; senate: HTTP 403). Source appears to be offline.",
-     "raw": {},
-     "evidence": "weak"
-    },
-    {
-     "name": "social_spike",
-     "weight": 1.0,
-     "triggered": true,
-     "strength": 0.5551,
-     "points": 0.5551,
-     "score_contribution": 0.58,
-     "status": "ok",
-     "detail": "Attention spike: wikipedia z=+2.2. Short-lived signal - often reverses within days.",
-     "raw": {
-      "zscores": {
-       "wikipedia": 2.22
-      },
-      "notes": {
-       "reddit": "REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)"
-      }
-     },
      "evidence": "short-lived"
     },
     {
@@ -5058,8 +5156,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "unavailable",
-     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
+     "status": "ok",
+     "detail": "No unusual attention (wikipedia z=-1.5; need z >= 2).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -6471,97 +6569,6 @@
    ]
   },
   {
-   "ticker": "PFG",
-   "keyword": "Principal Financial Group",
-   "source": "sp500",
-   "on_watchlist": false,
-   "sector": "Financials",
-   "last_close": 98.11,
-   "tier": null,
-   "score": 0.99,
-   "alert": false,
-   "summary": "1.0/10 - 1 of 6 signals fired (short_squeeze_setup); below alert threshold (5).",
-   "math": "Math: 0.94 pts / 9.5 possible x 10 = 0.99. Alert threshold 5.",
-   "signals": [
-    {
-     "name": "earnings_drift",
-     "weight": 3.0,
-     "triggered": false,
-     "strength": 0.0,
-     "points": 0.0,
-     "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "Last report 2026-10-26 (46d ago) is older than the 30-day drift window (surprise was -8.6%).",
-     "raw": {},
-     "evidence": "strong"
-    },
-    {
-     "name": "insider_buying",
-     "weight": 2.5,
-     "triggered": false,
-     "strength": 0.0,
-     "points": 0.0,
-     "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "0 insiders bought $10,000+ in the last 14 days; need 2+ distinct buyers.",
-     "raw": {},
-     "evidence": "moderate"
-    },
-    {
-     "name": "short_squeeze_setup",
-     "weight": 2.0,
-     "triggered": true,
-     "strength": 0.472,
-     "points": 0.944,
-     "score_contribution": 0.99,
-     "status": "ok",
-     "detail": "4.8% of float sold short, 7.1 days to cover (FINRA data as of 2026-11-13). Squeeze fuel only - historically high short interest is bearish on average.",
-     "raw": {
-      "short_pct_float": 4.84,
-      "days_to_cover": 7.08,
-      "short_interest_as_of": "2026-11-13"
-     },
-     "evidence": "mixed"
-    },
-    {
-     "name": "congressional_trades",
-     "weight": 0,
-     "triggered": false,
-     "strength": 0.0,
-     "points": 0.0,
-     "score_contribution": 0.0,
-     "status": "unavailable",
-     "detail": "Congress-trade mirrors unreachable (house: HTTP 403; senate: HTTP 403). Source appears to be offline.",
-     "raw": {},
-     "evidence": "weak"
-    },
-    {
-     "name": "social_spike",
-     "weight": 1.0,
-     "triggered": false,
-     "strength": 0.0,
-     "points": 0.0,
-     "score_contribution": 0.0,
-     "status": "unavailable",
-     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
-     "raw": {},
-     "evidence": "short-lived"
-    },
-    {
-     "name": "chart_patterns",
-     "weight": 1.0,
-     "triggered": false,
-     "strength": 0.0,
-     "points": 0.0,
-     "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "No confirmed breakout pattern.",
-     "raw": {},
-     "evidence": "mixed"
-    }
-   ]
-  },
-  {
    "ticker": "XEL",
    "keyword": "Xcel Energy",
    "source": "sp500",
@@ -6726,97 +6733,6 @@
      "score_contribution": 0.0,
      "status": "ok",
      "detail": "No unusual attention (wikipedia z=-0.0; need z >= 2).",
-     "raw": {},
-     "evidence": "short-lived"
-    },
-    {
-     "name": "chart_patterns",
-     "weight": 1.0,
-     "triggered": false,
-     "strength": 0.0,
-     "points": 0.0,
-     "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "No confirmed breakout pattern.",
-     "raw": {},
-     "evidence": "mixed"
-    }
-   ]
-  },
-  {
-   "ticker": "PAYX",
-   "keyword": "Paychex",
-   "source": "sp500",
-   "on_watchlist": false,
-   "sector": "Industrials",
-   "last_close": 112.68,
-   "tier": null,
-   "score": 0.97,
-   "alert": false,
-   "summary": "1.0/10 - 1 of 6 signals fired (short_squeeze_setup); below alert threshold (5).",
-   "math": "Math: 0.92 pts / 9.5 possible x 10 = 0.97. Alert threshold 5.",
-   "signals": [
-    {
-     "name": "earnings_drift",
-     "weight": 3.0,
-     "triggered": false,
-     "strength": 0.0,
-     "points": 0.0,
-     "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "Last report 2026-09-23 (79d ago) is older than the 30-day drift window (surprise was +1.5%).",
-     "raw": {},
-     "evidence": "strong"
-    },
-    {
-     "name": "insider_buying",
-     "weight": 2.5,
-     "triggered": false,
-     "strength": 0.0,
-     "points": 0.0,
-     "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "0 insiders bought $10,000+ in the last 14 days; need 2+ distinct buyers.",
-     "raw": {},
-     "evidence": "moderate"
-    },
-    {
-     "name": "short_squeeze_setup",
-     "weight": 2.0,
-     "triggered": true,
-     "strength": 0.46,
-     "points": 0.92,
-     "score_contribution": 0.97,
-     "status": "ok",
-     "detail": "6.3% of float sold short, 6.9 days to cover (FINRA data as of 2026-11-13). Squeeze fuel only - historically high short interest is bearish on average.",
-     "raw": {
-      "short_pct_float": 6.31,
-      "days_to_cover": 6.9,
-      "short_interest_as_of": "2026-11-13"
-     },
-     "evidence": "mixed"
-    },
-    {
-     "name": "congressional_trades",
-     "weight": 0,
-     "triggered": false,
-     "strength": 0.0,
-     "points": 0.0,
-     "score_contribution": 0.0,
-     "status": "unavailable",
-     "detail": "Congress-trade mirrors unreachable (house: HTTP 403; senate: HTTP 403). Source appears to be offline.",
-     "raw": {},
-     "evidence": "weak"
-    },
-    {
-     "name": "social_spike",
-     "weight": 1.0,
-     "triggered": false,
-     "strength": 0.0,
-     "points": 0.0,
-     "score_contribution": 0.0,
-     "status": "unavailable",
-     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -9082,8 +8998,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "No unusual attention (wikipedia z=-0.6; need z >= 2).",
+     "status": "unavailable",
+     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -11304,6 +11220,97 @@
    ]
   },
   {
+   "ticker": "GEN",
+   "keyword": "Gen Digital",
+   "source": "sp500",
+   "on_watchlist": false,
+   "sector": "Information Technology",
+   "last_close": 31.83,
+   "tier": null,
+   "score": 0.72,
+   "alert": false,
+   "summary": "0.7/10 - 1 of 6 signals fired (short_squeeze_setup); below alert threshold (5).",
+   "math": "Math: 0.69 pts / 9.5 possible x 10 = 0.72. Alert threshold 5.",
+   "signals": [
+    {
+     "name": "earnings_drift",
+     "weight": 3.0,
+     "triggered": false,
+     "strength": 0.0,
+     "points": 0.0,
+     "score_contribution": 0.0,
+     "status": "ok",
+     "detail": "Last report 2026-10-28 (44d ago) is older than the 30-day drift window (surprise was +2.8%).",
+     "raw": {},
+     "evidence": "strong"
+    },
+    {
+     "name": "insider_buying",
+     "weight": 2.5,
+     "triggered": false,
+     "strength": 0.0,
+     "points": 0.0,
+     "score_contribution": 0.0,
+     "status": "ok",
+     "detail": "0 insiders bought $10,000+ in the last 14 days; need 2+ distinct buyers.",
+     "raw": {},
+     "evidence": "moderate"
+    },
+    {
+     "name": "short_squeeze_setup",
+     "weight": 2.0,
+     "triggered": true,
+     "strength": 0.3433,
+     "points": 0.6866,
+     "score_contribution": 0.72,
+     "status": "ok",
+     "detail": "6.7% of float sold short, 5.2 days to cover (FINRA data as of 2026-11-13). Squeeze fuel only - historically high short interest is bearish on average.",
+     "raw": {
+      "short_pct_float": 6.67,
+      "days_to_cover": 5.15,
+      "short_interest_as_of": "2026-11-13"
+     },
+     "evidence": "mixed"
+    },
+    {
+     "name": "congressional_trades",
+     "weight": 0,
+     "triggered": false,
+     "strength": 0.0,
+     "points": 0.0,
+     "score_contribution": 0.0,
+     "status": "unavailable",
+     "detail": "Congress-trade mirrors unreachable (house: HTTP 403; senate: HTTP 403). Source appears to be offline.",
+     "raw": {},
+     "evidence": "weak"
+    },
+    {
+     "name": "social_spike",
+     "weight": 1.0,
+     "triggered": false,
+     "strength": 0.0,
+     "points": 0.0,
+     "score_contribution": 0.0,
+     "status": "unavailable",
+     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
+     "raw": {},
+     "evidence": "short-lived"
+    },
+    {
+     "name": "chart_patterns",
+     "weight": 1.0,
+     "triggered": false,
+     "strength": 0.0,
+     "points": 0.0,
+     "score_contribution": 0.0,
+     "status": "ok",
+     "detail": "No confirmed breakout pattern.",
+     "raw": {},
+     "evidence": "mixed"
+    }
+   ]
+  },
+  {
    "ticker": "ADSK",
    "keyword": "Autodesk",
    "source": "sp500",
@@ -11739,8 +11746,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "No unusual attention (wikipedia z=+0.6; need z >= 2).",
+     "status": "unavailable",
+     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -25207,7 +25214,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -25265,8 +25272,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "No unusual attention (wikipedia z=+1.3; need z >= 2).",
+     "status": "unavailable",
+     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -25294,7 +25301,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -25352,8 +25359,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "No unusual attention (wikipedia z=+0.2; need z >= 2).",
+     "status": "unavailable",
+     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -25381,7 +25388,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -25439,8 +25446,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "No unusual attention (wikipedia z=+0.9; need z >= 2).",
+     "status": "unavailable",
+     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -25468,7 +25475,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -25526,8 +25533,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "No unusual attention (wikipedia z=-0.5; need z >= 2).",
+     "status": "unavailable",
+     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -25563,7 +25570,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -25621,8 +25628,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "No unusual attention (wikipedia z=-0.8; need z >= 2).",
+     "status": "unavailable",
+     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -25650,7 +25657,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -25708,8 +25715,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "No unusual attention (wikipedia z=-0.3; need z >= 2).",
+     "status": "unavailable",
+     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -25737,7 +25744,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -25795,8 +25802,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "No unusual attention (wikipedia z=-0.4; need z >= 2).",
+     "status": "unavailable",
+     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -25824,7 +25831,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -25882,8 +25889,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "No unusual attention (wikipedia z=+0.4; need z >= 2).",
+     "status": "unavailable",
+     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -25911,7 +25918,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -25969,8 +25976,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "No unusual attention (wikipedia z=-0.0; need z >= 2).",
+     "status": "unavailable",
+     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -25998,7 +26005,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -26056,8 +26063,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "No unusual attention (wikipedia z=-1.1; need z >= 2).",
+     "status": "unavailable",
+     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -26085,7 +26092,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -26143,8 +26150,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "No unusual attention (wikipedia z=+1.0; need z >= 2).",
+     "status": "unavailable",
+     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -26172,7 +26179,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -26230,8 +26237,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "No unusual attention (wikipedia z=+0.5; need z >= 2).",
+     "status": "unavailable",
+     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -26259,7 +26266,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -26317,8 +26324,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "No unusual attention (wikipedia z=-1.0; need z >= 2).",
+     "status": "unavailable",
+     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -26346,7 +26353,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -26404,8 +26411,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "No unusual attention (wikipedia z=-0.0; need z >= 2).",
+     "status": "unavailable",
+     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -26433,7 +26440,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -26491,8 +26498,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "No unusual attention (wikipedia z=-0.6; need z >= 2).",
+     "status": "unavailable",
+     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -35576,7 +35583,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -35634,8 +35641,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "unavailable",
-     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
+     "status": "ok",
+     "detail": "No unusual attention (wikipedia z=+0.2; need z >= 2).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -35750,7 +35757,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -35808,8 +35815,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "unavailable",
-     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
+     "status": "ok",
+     "detail": "No unusual attention (wikipedia z=-0.5; need z >= 2).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -35837,7 +35844,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -35895,8 +35902,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "unavailable",
-     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
+     "status": "ok",
+     "detail": "No unusual attention (wikipedia z=+0.6; need z >= 2).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -35924,7 +35931,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -35982,8 +35989,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "unavailable",
-     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
+     "status": "ok",
+     "detail": "No unusual attention (wikipedia z=-0.0; need z >= 2).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -36011,7 +36018,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -36069,8 +36076,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "unavailable",
-     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
+     "status": "ok",
+     "detail": "No unusual attention (wikipedia z=-0.4; need z >= 2).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -36098,7 +36105,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -36156,8 +36163,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "unavailable",
-     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
+     "status": "ok",
+     "detail": "No unusual attention (wikipedia z=+0.4; need z >= 2).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -36185,7 +36192,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -36243,8 +36250,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "unavailable",
-     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
+     "status": "ok",
+     "detail": "No unusual attention (wikipedia z=-0.3; need z >= 2).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -36272,7 +36279,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -36330,8 +36337,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "unavailable",
-     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
+     "status": "ok",
+     "detail": "No unusual attention (wikipedia z=-1.1; need z >= 2).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -36359,7 +36366,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -36417,8 +36424,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "unavailable",
-     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
+     "status": "ok",
+     "detail": "No unusual attention (wikipedia z=-0.3; need z >= 2).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -36446,7 +36453,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -36504,8 +36511,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "unavailable",
-     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
+     "status": "ok",
+     "detail": "No unusual attention (wikipedia z=-1.4; need z >= 2).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -36533,7 +36540,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -36591,8 +36598,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "unavailable",
-     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
+     "status": "ok",
+     "detail": "No unusual attention (wikipedia z=-0.6; need z >= 2).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -39578,7 +39585,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -39636,8 +39643,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "No unusual attention (wikipedia z=+0.9; need z >= 2).",
+     "status": "unavailable",
+     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -39665,7 +39672,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -39723,8 +39730,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "No unusual attention (wikipedia z=-0.4; need z >= 2).",
+     "status": "unavailable",
+     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -39752,7 +39759,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -39810,8 +39817,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "No unusual attention (wikipedia z=+2.0; need z >= 2).",
+     "status": "unavailable",
+     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -39839,7 +39846,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -39897,8 +39904,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "No unusual attention (wikipedia z=-0.5; need z >= 2).",
+     "status": "unavailable",
+     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -39926,7 +39933,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -39984,8 +39991,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "No unusual attention (wikipedia z=-1.8; need z >= 2).",
+     "status": "unavailable",
+     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -40013,7 +40020,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -40071,8 +40078,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "No unusual attention (wikipedia z=-0.0; need z >= 2).",
+     "status": "unavailable",
+     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -40100,7 +40107,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -40158,8 +40165,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "No unusual attention (wikipedia z=-1.3; need z >= 2).",
+     "status": "unavailable",
+     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -40187,7 +40194,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -40245,8 +40252,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "No unusual attention (wikipedia z=+0.8; need z >= 2).",
+     "status": "unavailable",
+     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -40274,7 +40281,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -40332,8 +40339,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "No unusual attention (wikipedia z=+0.6; need z >= 2).",
+     "status": "unavailable",
+     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -40361,7 +40368,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -40419,8 +40426,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "No unusual attention (wikipedia z=-0.9; need z >= 2).",
+     "status": "unavailable",
+     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -40448,7 +40455,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -40506,8 +40513,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "No unusual attention (wikipedia z=+0.2; need z >= 2).",
+     "status": "unavailable",
+     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -40535,7 +40542,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -40593,8 +40600,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "No unusual attention (wikipedia z=+0.6; need z >= 2).",
+     "status": "unavailable",
+     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -40622,7 +40629,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -40680,8 +40687,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "No unusual attention (wikipedia z=-0.5; need z >= 2).",
+     "status": "unavailable",
+     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
      "raw": {},
      "evidence": "short-lived"
     },
@@ -40709,7 +40716,7 @@
    "tier": null,
    "score": 0.0,
    "alert": false,
-   "summary": "0.0/10 - no signals fired (5 of 6 could be checked); below alert threshold (5).",
+   "summary": "0.0/10 - no signals fired (4 of 6 could be checked); below alert threshold (5).",
    "math": "Math: 0.00 pts / 9.5 possible x 10 = 0.00. Alert threshold 5.",
    "signals": [
     {
@@ -40767,8 +40774,8 @@
      "strength": 0.0,
      "points": 0.0,
      "score_contribution": 0.0,
-     "status": "ok",
-     "detail": "No unusual attention (wikipedia z=-0.1; need z >= 2).",
+     "status": "unavailable",
+     "detail": "No social data (wikipedia: HTTPError: 429 Client Error: Too Many Requests for url: https://wikimedia.org/api/rest_v1/m; reddit: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set (skipped)).",
      "raw": {},
      "evidence": "short-lived"
     },
