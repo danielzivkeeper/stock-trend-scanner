@@ -264,10 +264,10 @@
    "entry_date": "2026-12-03",
    "entry": 34.099998474121094,
    "exit_date": "2026-12-17",
-   "exit": 35.54999923706055,
-   "return": 0.0425,
-   "spy_return": null,
-   "excess": null
+   "exit": 35.5,
+   "return": 0.0411,
+   "spy_return": -0.0271,
+   "excess": 0.0682
   },
   {
    "ticker": "TGTX",
@@ -277,10 +277,14 @@
     "earnings_drift",
     "short_squeeze_setup"
    ],
-   "status": "pending",
+   "status": "done",
    "entry_date": "2026-12-03",
    "entry": 70.4800033569336,
-   "note": "9 of 10 trading days elapsed"
+   "exit_date": "2026-12-17",
+   "exit": 65.55000305175781,
+   "return": -0.0699,
+   "spy_return": -0.0271,
+   "excess": -0.0428
   },
   {
    "ticker": "KHC",
@@ -291,10 +295,14 @@
     "short_squeeze_setup",
     "social_spike"
    ],
-   "status": "pending",
+   "status": "done",
    "entry_date": "2026-12-04",
    "entry": 25.540000915527344,
-   "note": "8 of 10 trading days elapsed"
+   "exit_date": "2026-12-18",
+   "exit": 23.56999969482422,
+   "return": -0.0771,
+   "spy_return": -0.0039,
+   "excess": -0.0733
   },
   {
    "ticker": "JBL",
@@ -306,19 +314,21 @@
     "chart_patterns"
    ],
    "status": "pending",
-   "note": "entry day not reached yet"
+   "entry_date": "2026-12-18",
+   "entry": 315.5899963378906,
+   "note": "0 of 10 trading days elapsed"
   }
  ],
  "summary": {
   "hold_days": 10,
   "min_score": 5.0,
-  "completed": 15,
-  "pending": 3,
-  "avg_return": 0.0022,
-  "median_return": 0.0006,
-  "win_rate": 0.5333,
-  "avg_excess_vs_spy": 0.0301,
-  "beat_spy_rate": 0.7143
+  "completed": 17,
+  "pending": 1,
+  "avg_return": -0.0068,
+  "median_return": -0.0171,
+  "win_rate": 0.4706,
+  "avg_excess_vs_spy": 0.022,
+  "beat_spy_rate": 0.6471
  },
- "generated_at": "2026-12-18T01:00:32+00:00"
+ "generated_at": "2026-12-18T17:53:18+00:00"
 }
